@@ -1,0 +1,785 @@
+HL2001_3a  Huang & Liu 2001 (3a) ms. 2-3  [HL2001]
+  Zhangsan renwei Lisi hen ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Zhangsan, λx[hate(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(Lisi, Lisi)
+
+HL2001_3b  Huang & Liu 2001 (3b) ms. 2-3  [HL2001]
+  Zhangsan song (gei) Lisi yi-zhang ziji-de xiangpian
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): give(Zhangsan, Lisi, yi-zhang Zhangsan de xiangpian)
+  j  Lisi           reported *   predicted REJECTED           
+
+HL2001_3c  Huang & Liu 2001 (3c) ms. 2-3  [HL2001]
+  Zhangsan-de jiaoao hai-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(jiaoao, Zhangsan)
+  m  jiaoao         (outside gold) predicted REJECTED
+
+HL2001_3d  Huang & Liu 2001 (3d) ms. 2-3  [HL2001]
+  Zhangsan renwei ni hen ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  ni             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(ni, ni)
+
+HL2001_8a  Huang & Liu 2001 (8a) ms. 6  [HL2001]
+  Zhangsan gaosu wo Lisi hen ziji
+  i  Zhangsan       reported *   predicted MARGINAL           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      + BLK-01w      non-subject 1st/2nd outside DDR: ['DP:j/object']
+      + LK2021       object blocker only: weaker blocking (Exp 1a vs 2a)
+  j  wo             reported *   predicted REJECTED           
+  k  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(Lisi, Lisi)
+
+HL2001_8b  Huang & Liu 2001 (8b) ms. 6  [HL2001]
+  Zhangsan dui wo shuo Lisi chang piping ziji
+  i  Zhangsan       reported *   predicted MARGINAL           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      + BLK-01w      non-subject 1st/2nd outside DDR: ['DP:j/object']
+      + LK2021       object blocker only: weaker blocking (Exp 1a vs 2a)
+  j  wo             reported *   predicted REJECTED           
+  k  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_9  Huang & Liu 2001 (9) ms. 6  [HL2001]
+  Lisi zhidao tamen chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): know(Lisi, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_10  Huang & Liu 2001 (10) ms. 6  [HL2001]
+  tamen zhidao Lisi chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+  j  tamen          reported *   predicted REJECTED           
+
+HL2001_11a  Huang & Liu 2001 (11a) ms. 7  [HL2001]
+  Zhangsan danxin wo hui piping ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+
+HL2001_11b  Huang & Liu 2001 (11b) ms. 7  [HL2001]
+  wo danxin Zhangsan hui piping ziji
+  i  wo             reported ?   predicted MARGINAL           
+  j  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Zhangsan)
+
+HL2001_11c  Huang & Liu 2001 (11c) ms. 7  [HL2001]
+  ni danxin Zhangsan hui piping ziji ma?
+  i  ni             reported ?   predicted MARGINAL           
+  j  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Zhangsan)
+
+HL2001_13  Huang & Liu 2001 (13), (55)-(56) ms. 8, 26  [HL2001]
+  ZS renwei LS zhidao WW ba ziji-de shu song-gei-le ziji-de pengyou
+  k,k (WW, WW)       reported ok  predicted ACCEPTED           
+  j,j (LS, LS)       reported ok  predicted ACCEPTED           
+  i,i (ZS, ZS)       reported ok  predicted ACCEPTED           
+  k,j (WW, LS)       reported ok  predicted ACCEPTED           
+  k,i (WW, ZS)       reported ok  predicted ACCEPTED           
+  j,k (LS, WW)       reported ok  predicted ACCEPTED           
+  i,k (ZS, WW)       reported ok  predicted ACCEPTED           
+  i,j (ZS, LS)       reported *   predicted REJECTED           
+  j,i (LS, ZS)       reported *   predicted REJECTED           
+
+HL2001_26  Huang & Liu 2001 (26) ms. 12  [HL2001]
+  Zhangsan shuo Lisi piping-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Zhangsan, λx[criticize(Lisi, x)])
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_27  Huang & Liu 2001 (27) ms. 12  [HL2001]
+  Zhangsan bu xihuan nage piping ziji de ren
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= ren)      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(e (= ren), e (= ren))
+
+HL2001_29  Huang & Liu 2001 (29) ms. 12  [HL2001]
+  yinwei Lisi piping-le ziji, Zhangsan gandao hen shangxin
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_35b  Huang & Liu 2001 (35b) ms. 16  [HL2001]
+  ziji-de xiaohai mei de jiang de xiaoxi shi Lisi hen shangxin
+  i  Lisi           reported ok  predicted ACCEPTED           
+
+HL2001_35c  Huang & Liu 2001 (35c) ms. 16  [HL2001]
+  Zhangsan lai kan ziji de shihou, Lisi zheng zai kan shu
+  i  Lisi           reported ?   predicted MARGINAL           
+  j  Zhangsan       (outside gold) predicted ACCEPTED
+
+HL2001_40  Huang & Liu 2001 (40) ms. 19-20  [HL2001]
+  Zhangsan shuo pashou tou-le ziji-de pibao [non-de se scenario]
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  pashou         (outside gold) predicted ACCEPTED
+
+HL2001_40_dese  Huang & Liu 2001 (40) ms. 19-20  [HL2001]
+  Zhangsan shuo pashou tou-le ziji-de pibao [de se]
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Zhangsan, λx[tou-le(pashou, x de pibao)])
+  j  pashou         (outside gold) predicted ACCEPTED
+
+HL2001_41a  Huang & Liu 2001 (41a) ms. 20  [HL2001]
+  Zhangsan kuajiang ziji xia-le Lisi yi tiao
+  i  Lisi           reported ok  predicted ACCEPTED           
+  j  Zhangsan       (outside gold) predicted ACCEPTED
+
+HL2001_41b  Huang & Liu 2001 (41b) ms. 20  [HL2001]
+  Zhangsan kuajiang Lisi xia-le ziji yi tiao
+  i  Lisi           reported *   predicted REJECTED           
+  j  Zhangsan       (outside gold) predicted UNDETERMINED
+
+HL2001_43a  Huang & Liu 2001 (43a) ms. 21  [HL2001]
+  Zhangsan kuajiang-le changchang piping ziji de naxie ren
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= ren)      (outside gold) predicted ACCEPTED
+
+HL2001_43b  Huang & Liu 2001 (43b) ms. 21  [HL2001]
+  Zhangsan kuajiang-le houlai sha si ziji de naxie ren
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  e (= ren)      (outside gold) predicted ACCEPTED
+
+HL2001_46  Huang & Liu 2001 (46) ms. 22  [HL2001]
+  (dang) Lisi piping ziji de shihou, Zhangsan zheng zai kan shu
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_57  Huang & Liu 2001 (57) ms. 27  [HL2001]
+  Lisi shuo tamen chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Lisi, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_58  Huang & Liu 2001 (58) ms. 27  [HL2001]
+  tamen shuo Lisi chang piping ziji
+  i  tamen          reported *   predicted REJECTED           
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_59  Huang & Liu 2001 (59) ms. 27  [HL2001]
+  tamen shuo tamen chang piping ziji
+  i  tamen          reported *   predicted REJECTED           
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_60  Huang & Liu 2001 (60) ms. 27  [HL2001]
+  tamen dou shuo Lisi chang piping ziji
+  i  tamen dou      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(tamen dou, λx[criticize(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_61  Huang & Liu 2001 (61) ms. 27  [HL2001]
+  tamen dou shuo tamen chang piping ziji
+  i  tamen dou      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(tamen dou, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_66  Huang & Liu 2001 (66) ms. 30  [HL2001]
+  Zhangsan gaosu wo ziji de fenshu
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Zhangsan, wo, Zhangsan de fenshu)
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_73a  Huang & Liu 2001 (73a) ms. 31  [HL2001]
+  Zhangsan gaosu wo ziji de erzi zui congming
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): congming(Zhangsan de erzi)
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_73b  Huang & Liu 2001 (73b) ms. 31  [HL2001]
+  Zhangsan gaosu wo Lisi zui xihuan ziji de erzi
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_73c  Huang & Liu 2001 (73c) ms. 31  [HL2001]
+  Zhangsan yiwei wo zui xihuan ziji de erzi
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_74a  Huang & Liu 2001 (74a) ms. 31  [HL2001]
+  Zhangsan dui wo shuo ziji piping-le Lisi
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Lisi)
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted REJECTED
+
+HL2001_74b  Huang & Liu 2001 (74b) ms. 31  [HL2001]
+  Zhangsan dui wo shuo Lisi piping-le ziji
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_74c  Huang & Liu 2001 (74c) ms. 31  [HL2001]
+  Zhangsan shuo wo piping-le ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_75a  Huang & Liu 2001 (75a) ms. 32  [HL2001]
+  Zhangsan xiang wo tuijian ziji piping-le Lisi de nei-ben shu
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Lisi)
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted REJECTED
+
+HL2001_75b  Huang & Liu 2001 (75b) ms. 32  [HL2001]
+  Zhangsan xiang wo tuijian Lisi piping-le ziji de nei-ben shu
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_75c  Huang & Liu 2001 (75c) ms. 32  [HL2001]
+  Zhangsan zui xihuan wo piping-le ziji de nei-ben shu
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_77  Huang & Liu 2001 (77) ms. 33  [HL2001]
+  Zhangsan de biaoqing gaosu wo ziji shi wugude
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): be(Zhangsan)
+  j  wo             reported *   predicted REJECTED           
+  m  biaoqing       (outside gold) predicted REJECTED
+
+HL2001_78  Huang & Liu 2001 (78) ms. 33  [HL2001]
+  Zhangsan de xin gen wo tandao-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tandao-le(xin, wo, Zhangsan)
+  m  xin            (outside gold) predicted REJECTED
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_79  Huang & Liu 2001 (79) ms. 33  [HL2001]
+  Zhangsan de shibai biaoshi tamen dui ziji mei xinxin
+  i  Zhangsan       reported *   predicted REJECTED           
+  m  shibai         (outside gold) predicted REJECTED
+  j  tamen          (outside gold) predicted ACCEPTED
+
+HL2001_fn18  Huang & Liu 2001 fn. 18 (i) ms. 51 and 52  [HL2001]
+  Zhangsan de baogao biaoshi tamen dui ziji mei xinxin
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  m  baogao         (outside gold) predicted REJECTED
+  j  tamen          (outside gold) predicted ACCEPTED
+
+CP2026_1  Chou & Phan 2026 (1) p. 2  [CP2026]
+  Tân bầu cho mình
+  i  Tân            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Tân, Tân)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_2  Chou & Phan 2026 (2) p. 2  [CP2026]
+  Nguyên nghĩ là Tân không nên bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Nguyên, λx[vote.for(Tân, x)])
+  j  Tân            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Tân, Tân)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_3  Chou & Phan 2026 (3) p. 2  [CP2026]
+  Ginny nói với Luna về mình
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Ginny, Luna, Ginny)
+  j  Luna           reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_4a  Chou & Phan 2026 (4a) p. 3  [CP2026]
+  Ginny bảo Luna là Mai bầu cho mình
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Ginny, λx[vote.for(Mai, x)])
+  j  Luna           reported *   predicted REJECTED           
+  k  Mai            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Mai, Mai)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_4b  Chou & Phan 2026 (4b) p. 3  [CP2026]
+  Ginny nghe từ Luna là Mai bầu cho mình
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hear(Ginny, λx[vote.for(Mai, x)])
+  j  Luna           reported *   predicted REJECTED           
+  k  Mai            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Mai, Mai)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_5  Chou & Phan 2026 (5) p. 3  [CP2026]
+  Mẹ của Ginny nói với Luna về mình
+  i  mẹ của Ginny   reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(mẹ của Ginny, Luna, mẹ của Ginny)
+  j  Ginny          reported *   predicted REJECTED           
+  k  Luna           reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_6a  Chou & Phan 2026 (6a) p. 3  [CP2026]
+  Việc Nguyên không hài lòng với mình làm Nam buồn
+  i  Nam            reported ok  predicted ACCEPTED           
+  x  Nguyên         (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_6b  Chou & Phan 2026 (6b) p. 3  [CP2026]
+  Khi Mai đến thăm mình, Nam đang lau nhà
+  i  Nam            reported ok  predicted ACCEPTED           
+  j  Mai            (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_7a  Chou & Phan 2026 (7a) p. 4  [HL2001]
+  Ginny de baogao hai-le ziji
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(baogao, Ginny)
+  m  baogao         (outside gold) predicted REJECTED
+
+CP2026_7b  Chou & Phan 2026 (7b) p. 4  [HL2001]
+  Ginny de baogao biaoshi ziji shi wugude
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): be(Ginny)
+  m  baogao         (outside gold) predicted REJECTED
+
+CP2026_7c  Chou & Phan 2026 (7c) p. 4  [HL2001]
+  Ginny de baogao biaoshi Lisi hai-le ziji
+  i  Ginny          reported ok  predicted ACCEPTED           
+  m  baogao         (outside gold) predicted REJECTED
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+CP2026_8a  Chou & Phan 2026 (8a) p. 4  [CP2026]
+  Bức thư của Ginny đã hại mình
+  i  Ginny          reported *   predicted REJECTED           
+  m  bức thư        (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_8b  Chou & Phan 2026 (8b) p. 4  [CP2026]
+  Bức thư của Ginny chứng tỏ là mình vô tội
+  i  Ginny          reported *   predicted REJECTED           
+  m  bức thư        (outside gold) predicted REJECTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_8c  Chou & Phan 2026 (8c) p. 4  [CP2026]
+  Bức thư của Ginny chứng tỏ Luna là người đã hại mình
+  i  Ginny          reported *   predicted REJECTED           
+  m  bức thư        (outside gold) predicted REJECTED
+  j  Luna           (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_9a  Chou & Phan 2026 (9a) p. 6  [CP2026]
+  Nguyên nghĩ tao không nên bầu cho mình
+  i  Nguyên         reported *   predicted REJECTED           
+  j  tao            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(tao, tao)
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_9b  Chou & Phan 2026 (9b) p. 6  [CP2026]
+  Nguyên nghĩ mày không nên bầu cho mình
+  i  Nguyên         reported *   predicted REJECTED           
+  j  mày            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(mày, mày)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_10a  Chou & Phan 2026 (10a) p. 7  [HL2001]
+  Akiu zhidao Lisi bu xihuan ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): know(Akiu, λx[like(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(Lisi, Lisi)
+
+CP2026_10b  Chou & Phan 2026 (10b) p. 7  [HL2001]
+  Akiu zhidao wo bu xihuan ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(wo, wo)
+
+CP2026_11a  Chou & Phan 2026 (11a) p. 7  [CP2026]
+  Nguyên nói với Tân Bình đã bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Nguyên, λx[vote.for(Bình, x)])
+  j  Tân            reported *   predicted REJECTED           
+  k  Bình           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Bình, Bình)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_11b  Chou & Phan 2026 (11b) p. 7  [CP2026]
+  Nguyên nói với tao Bình đã bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Nguyên, λx[vote.for(Bình, x)])
+  j  tao            reported *   predicted REJECTED           
+  k  Bình           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Bình, Bình)
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_55a  Chou & Phan 2026 (55a) p. 21  [CP2026]
+  Nguyên thuyết phục tao Bình đã bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): convince(Nguyên, λx[vote.for(Bình, x)])
+  j  tao            reported *   predicted REJECTED           
+  k  Bình           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Bình, Bình)
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_12a  Chou & Phan 2026 (12a) p. 7  [HL2001]
+  Akiu gaosu Lisi Bier chang piping ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Akiu, λx[criticize(Bier, x)])
+  j  Lisi           reported *   predicted REJECTED           
+  k  Bier           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Bier, Bier)
+
+CP2026_12b  Chou & Phan 2026 (12b) p. 7  [HL2001]
+  Akiu gaosu wo Bier chang piping ziji
+  i  Akiu           reported *   predicted MARGINAL           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      + BLK-01w      non-subject 1st/2nd outside DDR: ['DP:j/object']
+      + LK2021       object blocker only: weaker blocking (Exp 1a vs 2a)
+  j  wo             reported *   predicted REJECTED           
+  k  Bier           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Bier, Bier)
+
+CP2026_14  Chou & Phan 2026 (14) p. 8  [CP2026]
+  John nghĩ tao tin Nguyên đã bầu cho mình
+  i  John           reported *   predicted REJECTED           
+  j  tao            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): believe(tao, λx[vote.for(Nguyên, x)])
+  k  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Nguyên, Nguyên)
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_15a  Chou & Phan 2026 (15a) p. 9  [HL2001]
+  Akiu renwei Lisi de mama hai-le ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Akiu, λx[hurt(Lisi de mama, x)])
+  j  Lisi de mama   reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(Lisi de mama, Lisi de mama)
+  k  Lisi           reported *   predicted REJECTED           
+
+CP2026_15b  Chou & Phan 2026 (15b) p. 9  [HL2001]
+  Akiu renwei wo de mama hai-le ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  wo de mama     reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(wo de mama, wo de mama)
+  k  wo             reported *   predicted REJECTED           
+
+CP2026_16a  Chou & Phan 2026 (16a) p. 9  [CP2026]
+  Nguyên nghĩ là mẹ của Nam sẽ bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Nguyên, λx[vote.for(mẹ của Nam, x)])
+  j  mẹ của Nam     reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(mẹ của Nam, mẹ của Nam)
+  k  Nam            reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_16b  Chou & Phan 2026 (16b) p. 9  [CP2026]
+  Nguyên nghĩ là mẹ của tao sẽ bầu cho mình
+  i  Nguyên         reported %   predicted CONTEXT_DEPENDENT  
+  j  mẹ của tao     reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(mẹ của tao, mẹ của tao)
+  k  tao            reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_19_dese  Chou & Phan 2026 (19) p. 11  [CP2026]
+  Nguyên nói kẻ móc túi đã trộm ví của mình [de se]
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Nguyên, λx[steal(kẻ móc túi, ví của x)])
+  j  kẻ móc túi     (outside gold) predicted UNDETERMINED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_19_nondese  Chou & Phan 2026 (19) p. 11  [CP2026]
+  Nguyên nói kẻ móc túi đã trộm ví của mình [non-de se scenario]
+  i  Nguyên         reported *   predicted REJECTED           
+  j  kẻ móc túi     (outside gold) predicted UNDETERMINED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_fn8  Chou & Phan 2026 fn. 8 (i) p. 11  [CP2026]
+  Trái Đất tự quay quanh mình
+  i  Trái Đất       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): spin(Trái Đất, Trái Đất)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_21b  Chou & Phan 2026 (21b) p. 12  [CP2026]
+  Máy ATM không cho phép người dùng rút tiền từ mình
+  i  máy ATM        reported *   predicted REJECTED           
+  j  người dùng     (outside gold) predicted REJECTED
+  p  PRO            (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_fn22  Chou & Phan 2026 fn. 22 (ii) p. 36  [CP2026]
+  Ginny kể với Luna là mình đã giành được huy chương vàng năm 1990 [non-de se]
+  i  Ginny          reported #   predicted REJECTED           
+  j  Luna           (outside gold) predicted REJECTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_31  Chou & Phan 2026 (31) p. 14  [CP2026]
+  Zhangsan không thích những người phê bình mình
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= người)    (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_32  Chou & Phan 2026 (32) p. 15  [CP2026]
+  Zhangsan đã không gặp lại người đã cứu mạng mình
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= người)    (outside gold) predicted REJECTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_42a  Chou & Phan 2026 (42a) p. 17  [CP2026]
+  Từ nơi của Tân, Nguyên nghe nói Bình không bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hear(Nguyên, λx[vote.for(Bình, x)])
+  j  Tân            reported *   predicted REJECTED           
+  k  Bình           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Bình, Bình)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_44  Chou & Phan 2026 (44) p. 18  [CP2026]
+  Nguyên nói với Tân là Bình muốn gặp mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Nguyên, λx[meet(Bình, x)])
+  j  Tân            reported *   predicted REJECTED           
+  k  Bình           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): meet(Bình, Bình)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_59  Chou & Phan 2026 (58)-(59) p. 23  [CP2026]
+  [Nguyên nghĩ gì?] Nguyên nghĩ tao không nên bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Nguyên, λx[vote.for(tao, x)])
+  j  tao            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(tao, tao)
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_61  Chou & Phan 2026 (61) p. 24  [CP2026]
+  Nguyên phản đối vì nó nghĩ tao không nên bầu cho mình
+  i  nó (= Nguyên)  reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(nó (= Nguyên), λx[vote.for(tao, x)])
+  m  Nguyên         (outside gold) predicted UNDETERMINED
+  j  tao            (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_64  Chou & Phan 2026 (64) p. 25  [CP2026]
+  [Nguyên nghĩ bả sẽ bầu cho ai?] Nguyên nghĩ mẹ của tao sẽ bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Nguyên, λx[vote.for(mẹ của tao, x)])
+  j  mẹ của tao     reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(mẹ của tao, mẹ của tao)
+  k  tao            reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted REJECTED
+
+CP2026_67  Chou & Phan 2026 (66)-(67) p. 26  [HL2001]
+  [Lisi zenme xiang?] Lisi renwei wo bu gai piping ziji
+  i  Lisi           reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+
+CP2026_68  Chou & Phan 2026 (68) p. 26  [HL2001]
+  Lisi bu kaixin yinwei ta renwei wo bu gai piping ziji
+  i  ta (= Lisi)    reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+  m  Lisi           (outside gold) predicted UNDETERMINED
+
+CP2026_69a  Chou & Phan 2026 (69a) p. 27  [HL2001]
+  Akiu renwei ☞ta bu xihuan ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  ta             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(ta, ta)
+
+CP2026_69b  Chou & Phan 2026 (69b) p. 27  [CP2026]
+  Tân nghĩ ☞anh ấy đã trách mình
+  i  Tân            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Tân, λx[criticize(anh ấy, x)])
+  j  anh ấy         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(anh ấy, anh ấy)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_76  Chou & Phan 2026 (76) p. 31  [CP2026]
+  Tân tưởng Nguyên biết Nam bầu cho mình
+  i  Tân            reported ok  predicted ACCEPTED           
+  j  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): know(Nguyên, λx[vote.for(Nam, x)])
+  k  Nam            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Nam, Nam)
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_78b  Chou & Phan 2026 (78b) p. 32  [CP2026]
+  Mai thấy Nam đặt một bông hồng bên cạnh mình
+  i  Mai            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): see(Mai, λx[put(Nam, x)])
+  j  Nam            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): put(Nam, Nam)
+  i+j Mai+Nam        reported *   predicted REJECTED           
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_78c  Chou & Phan 2026 (78c) p. 32  [CP2026]
+  Mai bảo Nam rằng Hằng yêu mình
+  i  Mai            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Mai, λx[love(Hằng, x)])
+  j  Nam            reported *   predicted REJECTED           
+  i+j Mai+Nam        reported *   predicted REJECTED           
+  k  Hằng           (outside gold) predicted ACCEPTED
+  sp speaker        (outside gold) predicted ACCEPTED
+
+CP2026_81  Chou & Phan 2026 (81) p. 34  [CP2026]
+  Nguyên nghĩ Tân không nên bầu cho mình
+  i  Nguyên         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Nguyên, λx[vote.for(Tân, x)])
+  j  Tân            reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): vote.for(Tân, Tân)
+  sp speaker        reported ok  predicted ACCEPTED           
+
+CP2026_86  Chou & Phan 2026 (86) p. 37  [CP2026]
+  Nguyên nghĩ là mình không nên bầu cho mình
+  sp,sp (speaker, speaker) reported ok  predicted ACCEPTED           
+  i,i (Nguyên, Nguyên) reported ok  predicted ACCEPTED           
+  sp,i (speaker, Nguyên) reported *   predicted REJECTED           
+  i,sp (Nguyên, speaker) reported *   predicted REJECTED           
+
+CP2026_88  Chou & Phan 2026 (88) p. 38  [CP2026]
+  Nguyên thuyết phục mình là Bình không nên bầu cho mình
+  i,i (Nguyên, Nguyên) reported ok  predicted ACCEPTED           
+  sp,sp (speaker, speaker) reported ok  predicted ACCEPTED           
+  i,sp (Nguyên, speaker) reported ok  predicted ACCEPTED           
+  sp,i (speaker, Nguyên) reported ok  predicted ACCEPTED           
+
+CP2026_89  Chou & Phan 2026 (89) p. 38  [CP2026]
+  Nguyên thuyết phục mình là mình không nên bầu cho Bình
+  i,i (Nguyên, Nguyên) reported ok  predicted ACCEPTED           
+  sp,sp (speaker, speaker) reported ok  predicted ACCEPTED           
+  i,sp (Nguyên, speaker) reported ok  predicted ACCEPTED           
+  sp,i (speaker, Nguyên) reported ok  predicted ACCEPTED           
+
+N2014_3  Nishigauchi 2014 (3) p. 159  [N2014]
+  Taro-ga zibun-o home-ta
+  i  Taro           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): praise(Taro, Taro)
+
+N2014_12a  Nishigauchi 2014 (12a) p. 162  [N2014]
+  Mari-ga zibun-ni mizu-o kake-ta toki, Takasi-wa zubu-nure-ni nat-ta
+  i  Takasi         reported *   predicted REJECTED           
+  j  Mari           (outside gold) predicted ACCEPTED
+
+N2014_12b  Nishigauchi 2014 (12b) p. 162  [N2014]
+  Mari-ga zibun-ni mizu-o kake-ta node, Takasi-wa zubu-nure-ni nat-ta
+  i  Takasi         reported ok  predicted ACCEPTED           
+  j  Mari           (outside gold) predicted ACCEPTED
+
+N2014_24  Nishigauchi 2014 (24) p. 166  [N2014]
+  Iinkai-ga zibun-o erab-i_soo-ni_nat-ta toki, Takasi-wa huan-ni_nat
+  i  Takasi         reported ok  predicted ACCEPTED           
+  c  iinkai         (outside gold) predicted REJECTED
+
+N2014_25  Nishigauchi 2014 (25) p. 166  [N2014]
+  Iinkai-ga zibun-o erab-i_soo-ni_nat-ta toki, Takasi-wa gussuri_nemut
+  i  Takasi         reported *   predicted REJECTED           
+  c  iinkai         (outside gold) predicted REJECTED
+
+N2014_26  Nishigauchi 2014 (26) p. 166  [N2014]
+  Iinkai-ga zibun-o eran-de_kure-ta toki, Takasi-wa gussuri_nemut
+  i  Takasi         reported ok  predicted ACCEPTED           
+  c  iinkai         (outside gold) predicted REJECTED
+
+N2014_71a  Nishigauchi 2014 (71a) p. 188  [N2014]
+  Minna-ga zibun-o home-te simaw-ta toki, Takasi-wa gussuri_nemut
+  i  Takasi         reported *   predicted REJECTED           
+  c  minna          (outside gold) predicted REJECTED
+
+N2014_71b  Nishigauchi 2014 (71b) p. 188  [N2014]
+  Minna-ga zibun-o home-te simaw-ta toki, Takasi-wa hidoku_odoroi
+  i  Takasi         reported ok  predicted ACCEPTED           
+  c  minna          (outside gold) predicted REJECTED
+
+N2014_79  Nishigauchi 2014 (79) p. 190  [N2014]
+  C Kyoozyu-ga zibun-o in'yoo-sita koto-ga Takasi-o utyooten-ni_si-ta
+  i  Takasi         reported ok  predicted ACCEPTED           
+  c  C Kyoozyu      (outside gold) predicted ACCEPTED
+
+N2014_80  Nishigauchi 2014 (80) p. 190  [N2014]
+  C Kyoozyu-ga zibun-o in'yoo-sita koto-ga Takasi-o yuumei-ni_si-ta
+  i  Takasi         reported *   predicted REJECTED           
+  c  C Kyoozyu      (outside gold) predicted ACCEPTED
+
+N2014_81  Nishigauchi 2014 (81) p. 190  [N2014]
+  C Kyoozyu-ga zibun-o in'yoo-site_kure-ta koto-ga Takasi-o yuumei-ni_si-ta
+  i  Takasi         reported ok  predicted ACCEPTED           
+  c  C Kyoozyu      (outside gold) predicted ACCEPTED
+
+N2014_87a  Nishigauchi 2014 (87a) p. 193  [N2014]
+  Sensei-ga Mari-ni kootyoo-ga zibun-o mukae-ni_ki-te_kure-ru koto-o tutae-ta
+  i  Sensei         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Sensei, λx[mukae-ni_ki-te_kure-ru(kootyoo, x)])
+  j  Mari           reported ok  predicted ACCEPTED           
+  k  kootyoo        (outside gold) predicted ACCEPTED
+
+N2014_87b  Nishigauchi 2014 (87b) p. 193  [N2014]
+  Sensei-ga Mari-ni kootyoo-ga zibun-o suisen-si_soo-na koto-o tutae-ta
+  i  Sensei         reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Sensei, λx[suisen-si_soo-na(kootyoo, x)])
+  j  Mari           reported *   predicted REJECTED           
+  k  kootyoo        (outside gold) predicted REJECTED
+
+N2014_99  Nishigauchi 2014 (99) p. 198  [N2014]
+  Taroo-wa Mari-ga zibun-ni kasi-ta o-kane-o nakusi-ta rasii
+  i  Taroo          reported *   predicted REJECTED           
+  j  Mari           (outside gold) predicted ACCEPTED
+
+N2014_100  Nishigauchi 2014 (100) p. 198  [N2014]
+  Taroo-wa Mari-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii
+  i  Taroo          reported ok  predicted ACCEPTED           
+  j  Mari           (outside gold) predicted ACCEPTED
+
+N2014_101  Nishigauchi 2014 (101) p. 198  [N2014]
+  Taroo-wa boku-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii
+  i  Taroo          reported *   predicted REJECTED           
+  j  boku           (outside gold) predicted ACCEPTED
+
+N2014_101p  Nishigauchi 2014 (101') p. 198  [N2014]
+  Boku-wa Taro-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii
+  i  Boku           reported ok  predicted ACCEPTED           
+  j  Taro           (outside gold) predicted ACCEPTED
+
+S2018_34  Sundaresan 2018 (34) p. 11  [S2018]
+  Raman tann-æ paar-tt-aan
+  i  Raman          reported *   predicted REJECTED           
+
+S2018_14a  Sundaresan 2018 (14a) p. 7  [S2018]
+  Naan Seetha tann-æ paar-tt-aaɭ-ŭnnŭ so-nn-een
+  a  naan           reported *   predicted REJECTED           
+  i  Seetha         (outside gold) predicted REJECTED
+
+S2018_54  Sundaresan 2018 (54) p. 20  [S2018]
+  Naan taan school-ŭkkŭ poo-r-een-nnŭ so-nn-een
+  i  naan           reported *   predicted REJECTED           
+
+S2018_28  Sundaresan 2018 (28) p. 10  [S2018]
+  Raman-ŭkkŭ taan ʤejčč-æ višijam-ee teri-jaadŭ
+  i  Raman          reported ok  predicted ACCEPTED           
+
+S2018_38  Sundaresan 2018 (38) p. 12  [S2018]
+  Avaɭ avan taan paris-æ tookkapoo-gir-aaɭ-nnŭ namb-in-aan-ŭnnŭ pasaŋ-gaɭ-kiʈʈæ kaaʈʈ-in-aaɭ
+  i  avaɭ           reported ok  predicted ACCEPTED           
+  j  avan           reported *   predicted REJECTED           
+  k  pasaŋ-gaɭ      reported *   predicted REJECTED           
+
+S2018_39  Sundaresan 2018 (39) p. 12  [S2018]
+  Avaɭ avan taan paris-æ tookkapoo-gir-aan-nnŭ namb-in-aan-ŭnnŭ pasaŋ-gaɭ-kiʈʈæ kaaʈʈ-in-aaɭ
+  i  avaɭ           reported *   predicted REJECTED           
+  j  avan           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): believe(avan, λx[lose(x)])
+  k  pasaŋ-gaɭ      reported *   predicted REJECTED           
+
+S2018_42  Sundaresan 2018 (42) p. 13  [S2018]
+  Raman taan viiʈʈ-ŭkkŭ tanijaa poo-r-een-nnŭ so-nn-aan
+  i  Raman          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Raman, λx[go(x)])

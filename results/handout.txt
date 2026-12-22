@@ -1,0 +1,54 @@
+v10  | record          | ref | gold | M3                 | M4-main            | status
+1a  | HL2001_3a       | i   | ok   | ACCEPTED           | ACCEPTED           | match
+1a  | HL2001_3a       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+1b  | CP2026_2        | i   | ok   | ACCEPTED           | ACCEPTED           | match
+1b  | CP2026_2        | j   | ok   | ACCEPTED           | ACCEPTED           | match
+2a  | HL2001_3b       | i   | ok   | ACCEPTED           | ACCEPTED           | match
+2a  | HL2001_3b       | j   | *    | REJECTED           | REJECTED           | match
+2b  | CP2026_4a       | i   | ok   | ACCEPTED           | ACCEPTED           | match
+2b  | CP2026_4a       | j   | *    | REJECTED           | REJECTED           | match
+2b  | CP2026_4a       | k   | ok   | ACCEPTED           | ACCEPTED           | match
+3a  | CP2026_5        | i   | ok   | ACCEPTED           | ACCEPTED           | match
+3a  | CP2026_5        | j   | *    | REJECTED           | REJECTED           | match
+3a  | CP2026_5        | k   | *    | REJECTED           | REJECTED           | match
+3b  | CP2026_6a       | i   | ok   | ACCEPTED           | ACCEPTED           | match
+4a  | HL2001_3d       | i   | *    | REJECTED           | REJECTED           | match
+4a  | HL2001_3d       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+4b  | CP2026_9a       | i   | *    | REJECTED           | REJECTED           | match
+4b  | CP2026_9a       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+5   | CP2026_14       | i   | *    | REJECTED           | REJECTED           | match
+5   | CP2026_14       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+5   | CP2026_14       | k   | ok   | ACCEPTED           | ACCEPTED           | match
+6a  | HL2001_3c       | i   | ok   | REJECTED           | ACCEPTED           | match
+6b  | CP2026_8a       | i   | *    | REJECTED           | REJECTED           | match
+7a  | CP2026_12b      | i   | *    | REJECTED           | REJECTED           | match
+7a  | CP2026_12b      | j   | *    | REJECTED           | REJECTED           | match
+7a  | CP2026_12b      | k   | ok   | ACCEPTED           | ACCEPTED           | match
+7b  | CP2026_11b      | i   | ok   | REJECTED           | ACCEPTED           | match
+7b  | CP2026_11b      | j   | *    | REJECTED           | REJECTED           | match
+7b  | CP2026_11b      | k   | ok   | ACCEPTED           | ACCEPTED           | match
+8a  | CP2026_69a      | i   | *    | REJECTED           | REJECTED           | match
+8a  | CP2026_69a      | j   | ok   | ACCEPTED           | ACCEPTED           | match
+8b  | CP2026_69b      | i   | ok   | REJECTED           | ACCEPTED           | match
+8b  | CP2026_69b      | j   | ok   | ACCEPTED           | ACCEPTED           | match
+9a  | CP2026_15b      | i   | *    | REJECTED           | REJECTED           | match
+9a  | CP2026_15b      | j   | ok   | ACCEPTED           | ACCEPTED           | match
+9a  | CP2026_15b      | k   | *    | REJECTED           | REJECTED           | match
+9b  | CP2026_16b      | i   | %    | REJECTED           | CONTEXT_DEPENDENT  | match
+9b  | CP2026_16b      | j   | ok   | ACCEPTED           | ACCEPTED           | match
+9b  | CP2026_16b      | k   | *    | REJECTED           | REJECTED           | match
+10a | CP2026_59       | i   | ok   | REJECTED           | ACCEPTED           | match
+10a | CP2026_59       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+10b | CP2026_67       | i   | *    | REJECTED           | REJECTED           | match
+10b | CP2026_67       | j   | ok   | ACCEPTED           | ACCEPTED           | match
+19 example variants, 42 labeled readings: {'match': 42}
+All scored readings by model: match / covered / total. Development data only.
+M0           zh 56/95/95   vi 48/76/86   zh+vi 104/171/181   all 119/201/211
+M1           zh 59/95/95   vi 49/76/86   zh+vi 108/171/181   all 123/201/211
+M2           zh 70/95/95   vi 71/76/86   zh+vi 141/171/181   all 155/199/211
+M3           zh 83/95/95   vi 68/76/86   zh+vi 151/171/181   all 166/199/211
+M4-main      zh 92/95/95   vi 86/86/86   zh+vi 178/181/181   all 208/211/211
+M4-alt       zh 90/95/95   vi 86/86/86   zh+vi 176/181/181   all 206/211/211
+M4-main+LK   zh 92/95/95   vi 86/86/86   zh+vi 178/181/181   all 208/211/211
+Vietnamese only, add deictic competitors with all other code fixed:
+CP2026_69b i ACCEPTED REJECTED

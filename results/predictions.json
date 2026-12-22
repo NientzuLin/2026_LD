@@ -1,0 +1,8125 @@
+{
+  "HL2001_3a": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Zhangsan, λx[hate(Lisi, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no competitor"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD logophor (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Zhangsan, λx[hate(Lisi, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            "no other PIVOT"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Zhangsan, λx[hate(Lisi, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_2": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_3b": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "give(Zhangsan, Lisi, yi-zhang Zhangsan de xiangpian)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "give(Zhangsan, Lisi, yi-zhang Zhangsan de xiangpian)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "give(Zhangsan, Lisi, yi-zhang Zhangsan de xiangpian)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_4a": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "tell(Ginny, λx[vote.for(Mai, x)])"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Mai, Mai)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "tell(Ginny, λx[vote.for(Mai, x)])"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Mai, Mai)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "tell(Ginny, λx[vote.for(Mai, x)])"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Mai, Mai)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_5": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "say(mẹ của Ginny, Luna, mẹ của Ginny)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "say(mẹ của Ginny, Luna, mẹ của Ginny)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "say(mẹ của Ginny, Luna, mẹ của Ginny)"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_6a": {
+    "M3": {
+      "x": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "be.satisfied(Nguyên, Nguyên)"
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            true,
+            "experiencer of psych verb, stimulus contains r=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via experiencer (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "x+i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "x": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "be.satisfied(Nguyên, Nguyên)"
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            true,
+            "experiencer of psych verb, stimulus contains r=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via experiencer (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "x+i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "x": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "be.satisfied(Nguyên, Nguyên)"
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            true,
+            "experiencer of psych verb, stimulus contains r=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via experiencer (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "x+i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_3d": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(ni, ni)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "competitor in DDR: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(ni, ni)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hate(ni, ni)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_9a": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            true,
+            "SAP-EH: 1st/2nd person is the default empathy locus"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            true,
+            "SAP-EH: 1st/2nd person is the default empathy locus"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_14": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "believe(tao, λx[vote.for(Nguyên, x)])"
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Nguyên, Nguyên)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            true,
+            "SAP-EH: 1st/2nd person is the default empathy locus"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "believe(tao, λx[vote.for(Nguyên, x)])"
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Nguyên, Nguyên)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            true,
+            "SAP-EH: 1st/2nd person is the default empathy locus"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "believe(tao, λx[vote.for(Nguyên, x)])"
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Nguyên, Nguyên)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_3c": {
+    "M3": {
+      "m": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(jiaoao, jiaoao)"
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            false,
+            "antecedent animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(jiaoao, Zhangsan)"
+      }
+    },
+    "M4 alt": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            false,
+            "antecedent animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(jiaoao, Zhangsan)"
+      }
+    }
+  },
+  "CP2026_8a": {
+    "M3": {
+      "m": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(bức thư, bức thư)"
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "m": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(bức thư, bức thư)"
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "m": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(bức thư, bức thư)"
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      }
+    }
+  },
+  "CP2026_12b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Bier, Bier)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01w",
+            true,
+            "non-subject 1st/2nd outside DDR: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Bier, Bier)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Bier, Bier)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_11b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Bình, Bình)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "say(Nguyên, λx[vote.for(Bình, x)])"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Bình, Bình)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "say(Nguyên, λx[vote.for(Bình, x)])"
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Bình, Bình)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_69a": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(ta, ta)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "competitor in DDR: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(ta, ta)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(ta, ta)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_69b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(anh ấy, anh ấy)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Tân, λx[criticize(anh ấy, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(anh ấy, anh ấy)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Tân, λx[criticize(anh ấy, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(anh ấy, anh ấy)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_15b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:k"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(wo de mama, wo de mama)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "competitor in DDR: ['DP:k/possessor']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(wo de mama, wo de mama)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=True inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:k/possessor']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "hurt(wo de mama, wo de mama)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=True inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_16b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:k"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(mẹ của tao, mẹ của tao)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=True CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "CONTEXT_DEPENDENT",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:k/possessor']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            null,
+            "possessor only: SAP-EH vs SS-EH, speakers vary (C&P (63), (65))"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(mẹ của tao, mẹ của tao)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with k=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "CONTEXT_DEPENDENT",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:k/possessor']"
+          ],
+          [
+            "CTX-01",
+            false,
+            "discourse topic=False"
+          ],
+          [
+            "BLK-02",
+            null,
+            "possessor only: SAP-EH vs SS-EH, speakers vary (C&P (63), (65))"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(mẹ của tao, mẹ của tao)"
+      },
+      "k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with k=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_59": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            true,
+            "discourse topic=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "empathy via discourse topic, DDR conflict remains"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(tao, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "in DDR(a): ['DP:j/subject']"
+          ],
+          [
+            "CTX-01",
+            true,
+            "discourse topic=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "empathy via discourse topic, DDR conflict remains"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(tao, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(tao, tao)"
+      },
+      "sp": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            false,
+            "speaker pronoun conflicts in register with j=tao"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_67": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(wo, wo)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "competitor in DDR: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(wo, wo)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/subject']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(wo, wo)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_11b": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "worry(wo, λx[criticize(Zhangsan, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "MARGINAL",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "HL-ASYM",
+            true,
+            "1st/2nd-person LD antecedent: local binding preferred"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            "no other PIVOT"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "worry(wo, λx[criticize(Zhangsan, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_11c": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "worry(ni, λx[criticize(Zhangsan, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "MARGINAL",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "HL-ASYM",
+            true,
+            "1st/2nd-person LD antecedent: local binding preferred"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            "no other PIVOT"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "worry(ni, λx[criticize(Zhangsan, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Zhangsan, Zhangsan)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_73b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(Lisi, Lisi de erzi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01w",
+            true,
+            "non-subject 1st/2nd outside DDR: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(Lisi, Lisi de erzi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "like(Lisi, Lisi de erzi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_74b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01w",
+            true,
+            "non-subject 1st/2nd outside DDR: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_75b": {
+    "M3": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            null,
+            "not an attitude context of this candidate"
+          ],
+          [
+            "LOG-03",
+            null,
+            "empathy-locus test: unknown"
+          ],
+          [
+            "LOG-05",
+            true,
+            "inside co-argument DP (aware: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            [
+              "DP:j"
+            ]
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            null,
+            "not an attitude context of this candidate"
+          ],
+          [
+            "LOG-03",
+            null,
+            "empathy-locus test: unknown"
+          ],
+          [
+            "LOG-05",
+            true,
+            "inside co-argument DP (aware: unknown)"
+          ],
+          [
+            "BLK-01",
+            true,
+            "Pivot antecedent vs 1st/2nd/deictic: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            null,
+            "not an attitude context of this candidate"
+          ],
+          [
+            "LOG-03",
+            null,
+            "empathy-locus test: unknown"
+          ],
+          [
+            "LOG-05",
+            true,
+            "inside co-argument DP (aware: unknown)"
+          ],
+          [
+            "BLK-03",
+            true,
+            "PIVOT(s) in sentence: ['DP:j/object']"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False SubCom(inanimate)=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "k": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "criticize(Lisi, Lisi)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j+k": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_79": {
+    "M3": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=False SubCom(inanimate)=True"
+          ],
+          [
+            "SRC-01",
+            false,
+            "non-source noun outside the local domain, no independent perspective supplied"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=False SubCom(inanimate)=True"
+          ],
+          [
+            "SRC-01",
+            false,
+            "non-source noun outside the local domain, no independent perspective supplied"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "HL2001_fn18": {
+    "M3": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-02",
+            false,
+            "Subj=False"
+          ],
+          [
+            "SYN-02b",
+            false,
+            "experiencer of psych verb, stimulus contains r=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=False SubCom(inanimate)=True"
+          ],
+          [
+            "SRC-01",
+            true,
+            "source noun supports attribution to its possessor, check LD licensing"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via source (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no competitor"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD logophor (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local anaphor (Condition A): no blocking, no de se"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "m": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True SubCom(inanimate)=False"
+          ],
+          [
+            "LOG-01",
+            false,
+            "animate=False"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      },
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=False"
+          ],
+          [
+            "SYN-04",
+            true,
+            "SubCom=True inanimate container=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=False SubCom(inanimate)=True"
+          ],
+          [
+            "SRC-01",
+            true,
+            "source noun supports attribution to its possessor, check LD licensing"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via source (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            "no other PIVOT"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": null
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-04",
+            false,
+            "SubCom=False inanimate container=False"
+          ],
+          [
+            "ZIJI-ANIM",
+            true,
+            "antecedent animate=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "xinxin(tamen, tamen)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  },
+  "CP2026_81": {
+    "M3": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            false,
+            "InGC=False CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-03",
+            false,
+            []
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01a",
+            true,
+            "InGC=True CCom=True"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 main": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    },
+    "M4 alt": {
+      "i": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            false,
+            "CoArg=False"
+          ],
+          [
+            "SYN-02",
+            true,
+            "Subj=True"
+          ],
+          [
+            "LOG-01",
+            true,
+            "animate=True"
+          ],
+          [
+            "NUM-01",
+            true,
+            "semantically singular=True"
+          ],
+          [
+            "LOG-02",
+            true,
+            "attitude holder via attitude (de se: unknown)"
+          ],
+          [
+            "BLK-01",
+            false,
+            "no 1st/2nd person in DDR(a)"
+          ],
+          [
+            "RESULT",
+            true,
+            "LD (attitude)"
+          ]
+        ],
+        "kind": "ld",
+        "lf": "think(Nguyên, λx[vote.for(Tân, x)])"
+      },
+      "j": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "SYN-01b",
+            true,
+            "CoArg=True"
+          ],
+          [
+            "RESULT",
+            true,
+            "local (co-argument): no animacy, no blocking"
+          ]
+        ],
+        "kind": "local",
+        "lf": "vote.for(Tân, Tân)"
+      },
+      "sp": {
+        "status": "ACCEPTED",
+        "trace": [
+          [
+            "PRON-01",
+            true,
+            "independent speaker candidate"
+          ],
+          [
+            "PRON-02",
+            true,
+            "no listed register clash for the independent speaker pronoun"
+          ]
+        ],
+        "kind": "pron",
+        "lf": null
+      },
+      "i+j": {
+        "status": "REJECTED",
+        "trace": [
+          [
+            "NUM-01",
+            false,
+            "split antecedent = plural"
+          ]
+        ],
+        "kind": null,
+        "lf": null
+      }
+    }
+  }
+}

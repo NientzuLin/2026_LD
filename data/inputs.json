@@ -1,0 +1,4543 @@
+[
+ {
+  "id": "HL2001_3a",
+  "source": "Huang & Liu 2001",
+  "example": "(3a)",
+  "page": "ms. 2-3",
+  "language": "zh",
+  "sentence": "Zhangsan renwei Lisi hen ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V renwei] [CP [IP [DP:j Lisi] [VP [V hen] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_3b",
+  "source": "Huang & Liu 2001",
+  "example": "(3b)",
+  "page": "ms. 2-3",
+  "language": "zh",
+  "sentence": "Zhangsan song (gei) Lisi yi-zhang ziji-de xiangpian",
+  "tree": "[IP [DP:i Zhangsan] [VP [V song] [PP [P gei] [DP:j Lisi]] [DP yi-zhang [DP:r ziji] de xiangpian]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_3c",
+  "source": "Huang & Liu 2001",
+  "example": "(3c)",
+  "page": "ms. 2-3",
+  "language": "zh",
+  "sentence": "Zhangsan-de jiaoao hai-le ziji",
+  "tree": "[IP [DP:m [DP:i Zhangsan] de jiaoao] [VP [V hai-le] [DP:r ziji]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "jiaoao",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_3d",
+  "source": "Huang & Liu 2001",
+  "example": "(3d)",
+  "page": "ms. 2-3",
+  "language": "zh",
+  "sentence": "Zhangsan renwei ni hen ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V renwei] [CP [IP [DP:j ni] [VP [V hen] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "ni",
+    "person": 2,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_8a",
+  "source": "Huang & Liu 2001",
+  "example": "(8a)",
+  "page": "ms. 6",
+  "language": "zh",
+  "sentence": "Zhangsan gaosu wo Lisi hen ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V gaosu] [DP:j wo] [CP [IP [DP:k Lisi] [VP [V hen] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_8b",
+  "source": "Huang & Liu 2001",
+  "example": "(8b)",
+  "page": "ms. 6",
+  "language": "zh",
+  "sentence": "Zhangsan dui wo shuo Lisi chang piping ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [PP [P dui] [DP:j wo]] [V shuo] [CP [IP [DP:k Lisi] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_9",
+  "source": "Huang & Liu 2001",
+  "example": "(9)",
+  "page": "ms. 6",
+  "language": "zh",
+  "sentence": "Lisi zhidao tamen chang piping ziji",
+  "tree": "[IP [DP:i Lisi] [VP [V zhidao] [CP [IP [DP:j tamen] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_10",
+  "source": "Huang & Liu 2001",
+  "example": "(10)",
+  "page": "ms. 6",
+  "language": "zh",
+  "sentence": "tamen zhidao Lisi chang piping ziji",
+  "tree": "[IP [DP:j tamen] [VP [V zhidao] [CP [IP [DP:i Lisi] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_11a",
+  "source": "Huang & Liu 2001",
+  "example": "(11a)",
+  "page": "ms. 7",
+  "language": "zh",
+  "sentence": "Zhangsan danxin wo hui piping ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V danxin] [CP [IP [DP:j wo] [VP hui [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "wo/ni: wo version"
+ },
+ {
+  "id": "HL2001_11b",
+  "source": "Huang & Liu 2001",
+  "example": "(11b)",
+  "page": "ms. 7",
+  "language": "zh",
+  "sentence": "wo danxin Zhangsan hui piping ziji",
+  "tree": "[IP [DP:i wo] [VP [V danxin] [CP [IP [DP:j Zhangsan] [VP hui [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_11c",
+  "source": "Huang & Liu 2001",
+  "example": "(11c)",
+  "page": "ms. 7",
+  "language": "zh",
+  "sentence": "ni danxin Zhangsan hui piping ziji ma?",
+  "tree": "[IP [DP:i ni] [VP [V danxin] [CP [IP [DP:j Zhangsan] [VP hui [V piping] [DP:r ziji]]]]] ma]",
+  "nominals": {
+   "i": {
+    "form": "ni",
+    "person": 2,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_13",
+  "source": "Huang & Liu 2001",
+  "example": "(13), (55)-(56)",
+  "page": "ms. 8, 26",
+  "language": "zh",
+  "sentence": "ZS renwei LS zhidao WW ba ziji-de shu song-gei-le ziji-de pengyou",
+  "tree": "[IP [DP:i ZS] [VP [V renwei] [CP [IP [DP:j LS] [VP [V zhidao] [CP [IP [DP:k WW] [VP [PP [P ba] [DP [DP:r ziji] de shu]] [V song-gei-le] [DP [DP:r2 ziji] de pengyou]]]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "ZS",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "LS",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "WW",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   },
+   "r2": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "gold from H&L (56a-i): readings a-g available, h-i (two different LD antecedents) out"
+ },
+ {
+  "id": "HL2001_26",
+  "source": "Huang & Liu 2001",
+  "example": "(26)",
+  "page": "ms. 12",
+  "language": "zh",
+  "sentence": "Zhangsan shuo Lisi piping-le ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V shuo] [CP [IP [DP:j Lisi] [VP [V piping-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_27",
+  "source": "Huang & Liu 2001",
+  "example": "(27)",
+  "page": "ms. 12",
+  "language": "zh",
+  "sentence": "Zhangsan bu xihuan nage piping ziji de ren",
+  "tree": "[IP [DP:i Zhangsan] [VP bu [V xihuan] [DP nage [CP [IP [DP:j e] [VP [V piping] [DP:r ziji]]] de] ren]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "e (= ren)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_29",
+  "source": "Huang & Liu 2001",
+  "example": "(29)",
+  "page": "ms. 12",
+  "language": "zh",
+  "sentence": "yinwei Lisi piping-le ziji, Zhangsan gandao hen shangxin",
+  "tree": "[IP [CP [C yinwei] [IP [DP:j Lisi] [VP [V piping-le] [DP:r ziji]]]] [DP:i Zhangsan] [VP [V gandao] hen shangxin]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_35b",
+  "source": "Huang & Liu 2001",
+  "example": "(35b)",
+  "page": "ms. 16",
+  "language": "zh",
+  "sentence": "ziji-de xiaohai mei de jiang de xiaoxi shi Lisi hen shangxin",
+  "tree": "[IP [DP:n [CP [IP [DP:c [DP:r ziji] de xiaohai] [VP mei [V de] jiang]]] de xiaoxi] [VP [V shǐ] [DP:i Lisi] hen shangxin]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "xiaohai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "n": {
+    "form": "xiaoxi",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_35c",
+  "source": "Huang & Liu 2001",
+  "example": "(35c)",
+  "page": "ms. 16",
+  "language": "zh",
+  "sentence": "Zhangsan lai kan ziji de shihou, Lisi zheng zai kan shu",
+  "tree": "[IP [CP [IP [DP:j Zhangsan] [VP lai [V kan] [DP:r ziji]]] de [C shihou]] [DP:i Lisi] [VP zheng zai [V kan] shu]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_40",
+  "source": "Huang & Liu 2001",
+  "example": "(40)",
+  "page": "ms. 19-20",
+  "language": "zh",
+  "sentence": "Zhangsan shuo pashou tou-le ziji-de pibao [non-de se scenario]",
+  "tree": "[IP [DP:i Zhangsan] [VP [V shuo] [CP [IP [DP:j pashou] [VP [V tou-le] [DP [DP:r ziji] de pibao]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "pashou",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "scenario (H&L p. 19): Zhangsan reports a stolen purse without knowing it is his"
+ },
+ {
+  "id": "HL2001_40_dese",
+  "source": "Huang & Liu 2001",
+  "example": "(40)",
+  "page": "ms. 19-20",
+  "language": "zh",
+  "sentence": "Zhangsan shuo pashou tou-le ziji-de pibao [de se]",
+  "tree": "[IP [DP:i Zhangsan] [VP [V shuo] [CP [IP [DP:j pashou] [VP [V tou-le] [DP [DP:r ziji] de pibao]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "pashou",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": true
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "H&L p. 19: (40) is well formed only under the de se interpretation"
+ },
+ {
+  "id": "HL2001_41a",
+  "source": "Huang & Liu 2001",
+  "example": "(41a)",
+  "page": "ms. 20",
+  "language": "zh",
+  "sentence": "Zhangsan kuajiang ziji xia-le Lisi yi tiao",
+  "tree": "[IP [IP [DP:j Zhangsan] [VP [V kuajiang] [DP:r ziji]]] [VP [V xia-le] [DP:i Lisi] yi tiao]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_41b",
+  "source": "Huang & Liu 2001",
+  "example": "(41b)",
+  "page": "ms. 20",
+  "language": "zh",
+  "sentence": "Zhangsan kuajiang Lisi xia-le ziji yi tiao",
+  "tree": "[IP [IP [DP:j Zhangsan] [VP [V kuajiang] [DP:i Lisi]]] [VP [V xia-le] [DP:r ziji] yi tiao]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_43a",
+  "source": "Huang & Liu 2001",
+  "example": "(43a)",
+  "page": "ms. 21",
+  "language": "zh",
+  "sentence": "Zhangsan kuajiang-le changchang piping ziji de naxie ren",
+  "tree": "[IP [DP:i Zhangsan] [VP [V kuajiang-le] [DP [CP [IP [DP:j e] [VP changchang [V piping] [DP:r ziji]]] de] naxie ren]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "e (= ren)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_43b",
+  "source": "Huang & Liu 2001",
+  "example": "(43b)",
+  "page": "ms. 21",
+  "language": "zh",
+  "sentence": "Zhangsan kuajiang-le houlai sha si ziji de naxie ren",
+  "tree": "[IP [DP:i Zhangsan] [VP [V kuajiang-le] [DP [CP [IP [DP:j e] [VP houlai [V sha-si] [DP:r ziji]]] de] naxie ren]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "e (= ren)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware=False: H&L p. 21, Zhangsan cannot know about the later killing"
+ },
+ {
+  "id": "HL2001_46",
+  "source": "Huang & Liu 2001",
+  "example": "(46)",
+  "page": "ms. 22",
+  "language": "zh",
+  "sentence": "(dang) Lisi piping ziji de shihou, Zhangsan zheng zai kan shu",
+  "tree": "[IP [CP [IP [DP:j Lisi] [VP [V piping] [DP:r ziji]]] de [C shihou]] [DP:i Zhangsan] [VP zheng zai [V kan] shu]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_57",
+  "source": "Huang & Liu 2001",
+  "example": "(57)",
+  "page": "ms. 27",
+  "language": "zh",
+  "sentence": "Lisi shuo tamen chang piping ziji",
+  "tree": "[IP [DP:i Lisi] [VP [V shuo] [CP [IP [DP:j tamen] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "distributive": false
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_58",
+  "source": "Huang & Liu 2001",
+  "example": "(58)",
+  "page": "ms. 27",
+  "language": "zh",
+  "sentence": "tamen shuo Lisi chang piping ziji",
+  "tree": "[IP [DP:i tamen] [VP [V shuo] [CP [IP [DP:j Lisi] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "distributive": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_59",
+  "source": "Huang & Liu 2001",
+  "example": "(59)",
+  "page": "ms. 27",
+  "language": "zh",
+  "sentence": "tamen shuo tamen chang piping ziji",
+  "tree": "[IP [DP:i tamen] [VP [V shuo] [CP [IP [DP:j tamen] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "distributive": false
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_60",
+  "source": "Huang & Liu 2001",
+  "example": "(60)",
+  "page": "ms. 27",
+  "language": "zh",
+  "sentence": "tamen dou shuo Lisi chang piping ziji",
+  "tree": "[IP [DP:i tamen_dou] [VP [V shuo] [CP [IP [DP:j Lisi] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "tamen dou",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "distributive": true
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_61",
+  "source": "Huang & Liu 2001",
+  "example": "(61)",
+  "page": "ms. 27",
+  "language": "zh",
+  "sentence": "tamen dou shuo tamen chang piping ziji",
+  "tree": "[IP [DP:i tamen_dou] [VP [V shuo] [CP [IP [DP:j tamen] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "tamen dou",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "distributive": true
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_66",
+  "source": "Huang & Liu 2001",
+  "example": "(66)",
+  "page": "ms. 30",
+  "language": "zh",
+  "sentence": "Zhangsan gaosu wo ziji de fenshu",
+  "tree": "[IP [DP:i Zhangsan] [VP [V gaosu] [DP:j wo] [DP [DP:r ziji] de fenshu]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_73a",
+  "source": "Huang & Liu 2001",
+  "example": "(73a)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan gaosu wo ziji de erzi zui congming",
+  "tree": "[IP [DP:i Zhangsan] [VP [V gaosu] [DP:j wo] [CP [IP [DP [DP:r ziji] de erzi] [VP zui [V congming]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_73b",
+  "source": "Huang & Liu 2001",
+  "example": "(73b)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan gaosu wo Lisi zui xihuan ziji de erzi",
+  "tree": "[IP [DP:i Zhangsan] [VP [V gaosu] [DP:j wo] [CP [IP [DP:k Lisi] [VP zui [V xihuan] [DP [DP:r ziji] de erzi]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_73c",
+  "source": "Huang & Liu 2001",
+  "example": "(73c)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan yiwei wo zui xihuan ziji de erzi",
+  "tree": "[IP [DP:i Zhangsan] [VP [V yiwei] [CP [IP [DP:j wo] [VP zui [V xihuan] [DP [DP:r ziji] de erzi]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_74a",
+  "source": "Huang & Liu 2001",
+  "example": "(74a)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan dui wo shuo ziji piping-le Lisi",
+  "tree": "[IP [DP:i Zhangsan] [VP [PP [P dui] [DP:j wo]] [V shuo] [CP [IP [DP:r ziji] [VP [V piping-le] [DP:k Lisi]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_74b",
+  "source": "Huang & Liu 2001",
+  "example": "(74b)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan dui wo shuo Lisi piping-le ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [PP [P dui] [DP:j wo]] [V shuo] [CP [IP [DP:k Lisi] [VP [V piping-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_74c",
+  "source": "Huang & Liu 2001",
+  "example": "(74c)",
+  "page": "ms. 31",
+  "language": "zh",
+  "sentence": "Zhangsan shuo wo piping-le ziji",
+  "tree": "[IP [DP:i Zhangsan] [VP [V shuo] [CP [IP [DP:j wo] [VP [V piping-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_75a",
+  "source": "Huang & Liu 2001",
+  "example": "(75a)",
+  "page": "ms. 32",
+  "language": "zh",
+  "sentence": "Zhangsan xiang wo tuijian ziji piping-le Lisi de nei-ben shu",
+  "tree": "[IP [DP:i Zhangsan] [VP [PP [P xiang] [DP:j wo]] [V tuijian] [DP [CP [IP [DP:r ziji] [VP [V piping-le] [DP:k Lisi]]] de] nei-ben shu]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_75b",
+  "source": "Huang & Liu 2001",
+  "example": "(75b)",
+  "page": "ms. 32",
+  "language": "zh",
+  "sentence": "Zhangsan xiang wo tuijian Lisi piping-le ziji de nei-ben shu",
+  "tree": "[IP [DP:i Zhangsan] [VP [PP [P xiang] [DP:j wo]] [V tuijian] [DP [CP [IP [DP:k Lisi] [VP [V piping-le] [DP:r ziji]]] de] nei-ben shu]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_75c",
+  "source": "Huang & Liu 2001",
+  "example": "(75c)",
+  "page": "ms. 32",
+  "language": "zh",
+  "sentence": "Zhangsan zui xihuan wo piping-le ziji de nei-ben shu",
+  "tree": "[IP [DP:i Zhangsan] [VP zui [V xihuan] [DP [CP [IP [DP:j wo] [VP [V piping-le] [DP:r ziji]]] de] nei-ben shu]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_77",
+  "source": "Huang & Liu 2001",
+  "example": "(77)",
+  "page": "ms. 33",
+  "language": "zh",
+  "sentence": "Zhangsan de biaoqing gaosu wo ziji shi wugude",
+  "tree": "[IP [DP:m [DP:i Zhangsan] de biaoqing] [VP [V gaosu] [DP:j wo] [CP [IP [DP:r ziji] [VP [V shi] wugude]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "biaoqing",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_78",
+  "source": "Huang & Liu 2001",
+  "example": "(78)",
+  "page": "ms. 33",
+  "language": "zh",
+  "sentence": "Zhangsan de xin gen wo tandao-le ziji",
+  "tree": "[IP [DP:m [DP:i Zhangsan] de xin] [VP [PP [P gen] [DP:j wo]] [V tandao-le] [DP:r ziji]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "xin",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_79",
+  "source": "Huang & Liu 2001",
+  "example": "(79)",
+  "page": "ms. 33",
+  "language": "zh",
+  "sentence": "Zhangsan de shibai biaoshi tamen dui ziji mei xinxin",
+  "tree": "[IP [DP:m [DP:i Zhangsan] de shibai] [VP [V biaoshi] [CP [IP [DP:j tamen] [VP [PP [P dui] [DP:r ziji]] mei [V xinxin]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "shibai",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "HL2001_fn18",
+  "source": "Huang & Liu 2001",
+  "example": "fn. 18 (i)",
+  "page": "ms. 51 and 52",
+  "language": "zh",
+  "sentence": "Zhangsan de baogao biaoshi tamen dui ziji mei xinxin",
+  "tree": "[IP [DP:m [DP:i Zhangsan] de baogao] [VP [V biaoshi] [CP [IP [DP:j tamen] [VP [PP [P dui] [DP:r ziji]] mei [V xinxin]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tamen",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "baogao",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_1",
+  "source": "Chou & Phan 2026",
+  "example": "(1)",
+  "page": 2,
+  "language": "vi",
+  "sentence": "Tân bầu cho mình",
+  "tree": "[IP [DP:i Tân] [VP [V bầu] [PP [P cho] [DP:r mình]]]]",
+  "nominals": {
+   "i": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_2",
+  "source": "Chou & Phan 2026",
+  "example": "(2)",
+  "page": 2,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ là Tân không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP là [IP [DP:j Tân] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_3",
+  "source": "Chou & Phan 2026",
+  "example": "(3)",
+  "page": 2,
+  "language": "vi",
+  "sentence": "Ginny nói với Luna về mình",
+  "tree": "[IP [DP:i Ginny] [VP [V nói] [PP [P với] [DP:j Luna]] [PP [P về] [DP:r mình]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_4a",
+  "source": "Chou & Phan 2026",
+  "example": "(4a)",
+  "page": 3,
+  "language": "vi",
+  "sentence": "Ginny bảo Luna là Mai bầu cho mình",
+  "tree": "[IP [DP:i Ginny] [VP [V bảo] [DP:j Luna] [CP là [IP [DP:k Mai] [VP [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Mai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_4b",
+  "source": "Chou & Phan 2026",
+  "example": "(4b)",
+  "page": 3,
+  "language": "vi",
+  "sentence": "Ginny nghe từ Luna là Mai bầu cho mình",
+  "tree": "[IP [DP:i Ginny] [VP [V nghe] [PP [P từ] [DP:j Luna]] [CP là [IP [DP:k Mai] [VP [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Mai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_5",
+  "source": "Chou & Phan 2026",
+  "example": "(5)",
+  "page": 3,
+  "language": "vi",
+  "sentence": "Mẹ của Ginny nói với Luna về mình",
+  "tree": "[IP [DP:i [N Mẹ] [P của] [DP:j Ginny]] [VP [V nói] [PP [P với] [DP:k Luna]] [PP [P về] [DP:r mình]]]]",
+  "nominals": {
+   "i": {
+    "form": "mẹ của Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_6a",
+  "source": "Chou & Phan 2026",
+  "example": "(6a)",
+  "page": 3,
+  "language": "vi",
+  "sentence": "Việc Nguyên không hài lòng với mình làm Nam buồn",
+  "tree": "[IP [CP [IP [DP:x Nguyên] [VP không [V hài_lòng] [PP [P với] [DP:r mình]]]]] [VP [V làm] [DP:i Nam] buồn]]",
+  "nominals": {
+   "x": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "i": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i"
+   ]
+  },
+  "note": "empathy test: C&P (39) thân mến test; epithet test (29b)"
+ },
+ {
+  "id": "CP2026_6b",
+  "source": "Chou & Phan 2026",
+  "example": "(6b)",
+  "page": 3,
+  "language": "vi",
+  "sentence": "Khi Mai đến thăm mình, Nam đang lau nhà",
+  "tree": "[IP [CP [C khi] [IP [DP:j Mai] [VP đến [V thăm] [DP:r mình]]]] [DP:i Nam] [VP đang [V lau] nhà]]",
+  "nominals": {
+   "i": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i"
+   ]
+  },
+  "note": "empathy test: C&P (35)"
+ },
+ {
+  "id": "CP2026_7a",
+  "source": "Chou & Phan 2026",
+  "example": "(7a)",
+  "page": 4,
+  "language": "zh",
+  "sentence": "Ginny de baogao hai-le ziji",
+  "tree": "[IP [DP:m [DP:i Ginny] de baogao] [VP [V hai-le] [DP:r ziji]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "baogao",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_7b",
+  "source": "Chou & Phan 2026",
+  "example": "(7b)",
+  "page": 4,
+  "language": "zh",
+  "sentence": "Ginny de baogao biaoshi ziji shi wugude",
+  "tree": "[IP [DP:m [DP:i Ginny] de baogao] [VP [V biaoshi] [CP [IP [DP:r ziji] [VP [V shi] wugude]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "baogao",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_7c",
+  "source": "Chou & Phan 2026",
+  "example": "(7c)",
+  "page": 4,
+  "language": "zh",
+  "sentence": "Ginny de baogao biaoshi Lisi hai-le ziji",
+  "tree": "[IP [DP:m [DP:i Ginny] de baogao] [VP [V biaoshi] [CP [IP [DP:j Lisi] [VP [V hai-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "baogao",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_8a",
+  "source": "Chou & Phan 2026",
+  "example": "(8a)",
+  "page": 4,
+  "language": "vi",
+  "sentence": "Bức thư của Ginny đã hại mình",
+  "tree": "[IP [DP:m [N Bức_thư] [P của] [DP:i Ginny]] [VP đã [V hại] [DP:r mình]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "bức thư",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_8b",
+  "source": "Chou & Phan 2026",
+  "example": "(8b)",
+  "page": 4,
+  "language": "vi",
+  "sentence": "Bức thư của Ginny chứng tỏ là mình vô tội",
+  "tree": "[IP [DP:m [N Bức_thư] [P của] [DP:i Ginny]] [VP [V chứng_tỏ] [CP là [IP [DP:r mình] [VP vô_tội]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "bức thư",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_8c",
+  "source": "Chou & Phan 2026",
+  "example": "(8c)",
+  "page": 4,
+  "language": "vi",
+  "sentence": "Bức thư của Ginny chứng tỏ Luna là người đã hại mình",
+  "tree": "[IP [DP:m [N Bức_thư] [P của] [DP:i Ginny]] [VP [V chứng_tỏ] [CP [IP [DP:j Luna] [VP là người đã [V hại] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "m": {
+    "form": "bức thư",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_9a",
+  "source": "Chou & Phan 2026",
+  "example": "(9a)",
+  "page": 6,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ tao không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP [IP [DP:j tao] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_9b",
+  "source": "Chou & Phan 2026",
+  "example": "(9b)",
+  "page": 6,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ mày không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP [IP [DP:j mày] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "mày",
+    "person": 2,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_10a",
+  "source": "Chou & Phan 2026",
+  "example": "(10a)",
+  "page": 7,
+  "language": "zh",
+  "sentence": "Akiu zhidao Lisi bu xihuan ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V zhidao] [CP [IP [DP:j Lisi] [VP bu [V xihuan] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_10b",
+  "source": "Chou & Phan 2026",
+  "example": "(10b)",
+  "page": 7,
+  "language": "zh",
+  "sentence": "Akiu zhidao wo bu xihuan ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V zhidao] [CP [IP [DP:j wo] [VP bu [V xihuan] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_11a",
+  "source": "Chou & Phan 2026",
+  "example": "(11a)",
+  "page": 7,
+  "language": "vi",
+  "sentence": "Nguyên nói với Tân Bình đã bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nói] [PP [P với] [DP:j Tân]] [CP [IP [DP:k Bình] [VP đã [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_11b",
+  "source": "Chou & Phan 2026",
+  "example": "(11b)",
+  "page": 7,
+  "language": "vi",
+  "sentence": "Nguyên nói với tao Bình đã bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nói] [PP [P với] [DP:j tao]] [CP [IP [DP:k Bình] [VP đã [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_55a",
+  "source": "Chou & Phan 2026",
+  "example": "(55a)",
+  "page": 21,
+  "language": "vi",
+  "sentence": "Nguyên thuyết phục tao Bình đã bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V thuyết_phục] [DP:j tao] [CP [IP [DP:k Bình] [VP đã [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_12a",
+  "source": "Chou & Phan 2026",
+  "example": "(12a)",
+  "page": 7,
+  "language": "zh",
+  "sentence": "Akiu gaosu Lisi Bier chang piping ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V gaosu] [DP:j Lisi] [CP [IP [DP:k Bier] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bier",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_12b",
+  "source": "Chou & Phan 2026",
+  "example": "(12b)",
+  "page": 7,
+  "language": "zh",
+  "sentence": "Akiu gaosu wo Bier chang piping ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V gaosu] [DP:j wo] [CP [IP [DP:k Bier] [VP chang [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bier",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_14",
+  "source": "Chou & Phan 2026",
+  "example": "(14)",
+  "page": 8,
+  "language": "vi",
+  "sentence": "John nghĩ tao tin Nguyên đã bầu cho mình",
+  "tree": "[IP [DP:i John] [VP [V nghĩ] [CP [IP [DP:j tao] [VP [V tin] [CP [IP [DP:k Nguyên] [VP đã [V bầu] [PP [P cho] [DP:r mình]]]]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "John",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_15a",
+  "source": "Chou & Phan 2026",
+  "example": "(15a)",
+  "page": 9,
+  "language": "zh",
+  "sentence": "Akiu renwei Lisi de mama hai-le ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V renwei] [CP [IP [DP:j [DP:k Lisi] de mama] [VP [V hai-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Lisi de mama",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_15b",
+  "source": "Chou & Phan 2026",
+  "example": "(15b)",
+  "page": 9,
+  "language": "zh",
+  "sentence": "Akiu renwei wo de mama hai-le ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V renwei] [CP [IP [DP:j [DP:k wo] de mama] [VP [V hai-le] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo de mama",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_16a",
+  "source": "Chou & Phan 2026",
+  "example": "(16a)",
+  "page": 9,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ là mẹ của Nam sẽ bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP là [IP [DP:j [N mẹ] [P của] [DP:k Nam]] [VP sẽ [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "mẹ của Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_16b",
+  "source": "Chou & Phan 2026",
+  "example": "(16b)",
+  "page": 9,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ là mẹ của tao sẽ bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP là [IP [DP:j [N mẹ] [P của] [DP:k tao]] [VP sẽ [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "mẹ của tao",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_19_dese",
+  "source": "Chou & Phan 2026",
+  "example": "(19)",
+  "page": 11,
+  "language": "vi",
+  "sentence": "Nguyên nói kẻ móc túi đã trộm ví của mình [de se]",
+  "tree": "[IP [DP:i Nguyên] [VP [V nói] [CP [IP [DP:j kẻ_móc_túi] [VP đã [V trộm] [DP ví [P của] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "kẻ móc túi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": true
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "C&P p. 11: (19) is de se only"
+ },
+ {
+  "id": "CP2026_19_nondese",
+  "source": "Chou & Phan 2026",
+  "example": "(19)",
+  "page": 11,
+  "language": "vi",
+  "sentence": "Nguyên nói kẻ móc túi đã trộm ví của mình [non-de se scenario]",
+  "tree": "[IP [DP:i Nguyên] [VP [V nói] [CP [IP [DP:j kẻ_móc_túi] [VP đã [V trộm] [DP ví [P của] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "kẻ móc túi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "C&P p. 11: (19) is de se only; scenario: Nguyên does not recognise his own wallet"
+ },
+ {
+  "id": "CP2026_fn8",
+  "source": "Chou & Phan 2026",
+  "example": "fn. 8 (i)",
+  "page": 11,
+  "language": "vi",
+  "sentence": "Trái Đất tự quay quanh mình",
+  "tree": "[IP [DP:i Trái_Đất] [VP tự [V quay] [PP [P quanh] [DP:r mình]]]]",
+  "nominals": {
+   "i": {
+    "form": "Trái Đất",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_21b",
+  "source": "Chou & Phan 2026",
+  "example": "(21b)",
+  "page": 12,
+  "language": "vi",
+  "sentence": "Máy ATM không cho phép người dùng rút tiền từ mình",
+  "tree": "[IP [DP:i máy_ATM] [VP không [V cho_phép] [DP:j người_dùng] [IP [DP:p PRO] [VP [V rút] tiền [PP [P từ] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "máy ATM",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "j": {
+    "form": "người dùng",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "p": {
+    "form": "PRO",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "coref": "j"
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_fn22",
+  "source": "Chou & Phan 2026",
+  "example": "fn. 22 (ii)",
+  "page": 36,
+  "language": "vi",
+  "sentence": "Ginny kể với Luna là mình đã giành được huy chương vàng năm 1990 [non-de se]",
+  "tree": "[IP [DP:i Ginny] [VP [V kể] [PP [P với] [DP:j Luna]] [CP là [IP [DP:r mình] [VP đã [V giành_được] huy_chương_vàng năm_1990]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Ginny",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Luna",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "scenario fn. 22 (i): Ginny forgot she was the 1990 champion"
+ },
+ {
+  "id": "CP2026_31",
+  "source": "Chou & Phan 2026",
+  "example": "(31)",
+  "page": 14,
+  "language": "vi",
+  "sentence": "Zhangsan không thích những người phê bình mình",
+  "tree": "[IP [DP:i Zhangsan] [VP không [V thích] [DP những người [CP [IP [DP:j e] [VP [V phê_bình] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "e (= người)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i"
+   ]
+  },
+  "note": "diving scenario (non-de se); empathy test: C&P (36)"
+ },
+ {
+  "id": "CP2026_32",
+  "source": "Chou & Phan 2026",
+  "example": "(32)",
+  "page": 15,
+  "language": "vi",
+  "sentence": "Zhangsan đã không gặp lại người đã cứu mạng mình",
+  "tree": "[IP [DP:i Zhangsan] [VP đã không [V gặp] lại [DP người [CP [IP [DP:j e] [VP đã [V cứu] [DP mạng [DP:r mình]]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Zhangsan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "e (= người)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i"
+   ]
+  },
+  "note": "fire scenario (non-de se); empathy test: C&P (37)"
+ },
+ {
+  "id": "CP2026_42a",
+  "source": "Chou & Phan 2026",
+  "example": "(42a)",
+  "page": 17,
+  "language": "vi",
+  "sentence": "Từ nơi của Tân, Nguyên nghe nói Bình không bầu cho mình",
+  "tree": "[IP [PP [P từ_nơi_của] [DP:j Tân]] [DP:i Nguyên] [VP [V nghe_nói] [CP [IP [DP:k Bình] [VP không [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i",
+    "j",
+    "k"
+   ]
+  },
+  "note": "empathy test: C&P (42b) — all three can be empathy loci"
+ },
+ {
+  "id": "CP2026_44",
+  "source": "Chou & Phan 2026",
+  "example": "(44)",
+  "page": 18,
+  "language": "vi",
+  "sentence": "Nguyên nói với Tân là Bình muốn gặp mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nói] [PP [P với] [DP:j Tân]] [CP là [IP [DP:k Bình] [VP muốn [V gặp] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {
+   "empathy_locus": [
+    "i",
+    "j",
+    "k"
+   ]
+  },
+  "note": "empathy test: C&P (43)"
+ },
+ {
+  "id": "CP2026_59",
+  "source": "Chou & Phan 2026",
+  "example": "(58)-(59)",
+  "page": 23,
+  "language": "vi",
+  "sentence": "[Nguyên nghĩ gì?] Nguyên nghĩ tao không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP [IP [DP:j tao] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {
+   "preceding": "Nguyên nghĩ gì? 'What does Nguyên think?'",
+   "topic": "i"
+  },
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_61",
+  "source": "Chou & Phan 2026",
+  "example": "(61)",
+  "page": 24,
+  "language": "vi",
+  "sentence": "Nguyên phản đối vì nó nghĩ tao không nên bầu cho mình",
+  "tree": "[IP [DP:m Nguyên] [VP [V phản_đối] [CP [C vì] [IP [DP:i nó] [VP [V nghĩ] [CP [IP [DP:j tao] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]]]]",
+  "nominals": {
+   "m": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "coref": "i"
+   },
+   "i": {
+    "form": "nó (= Nguyên)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_64",
+  "source": "Chou & Phan 2026",
+  "example": "(64)",
+  "page": 25,
+  "language": "vi",
+  "sentence": "[Nguyên nghĩ bả sẽ bầu cho ai?] Nguyên nghĩ mẹ của tao sẽ bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP [IP [DP:j [N mẹ] [P của] [DP:k tao]] [VP sẽ [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "mẹ của tao",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "tao",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {
+   "preceding": "Nguyên nghĩ bả sẽ bầu cho ai?",
+   "topic": "i"
+  },
+  "tests": {},
+  "note": "topic: C&P (65b) T-EH favours Nguyên"
+ },
+ {
+  "id": "CP2026_67",
+  "source": "Chou & Phan 2026",
+  "example": "(66)-(67)",
+  "page": 26,
+  "language": "zh",
+  "sentence": "[Lisi zenme xiang?] Lisi renwei wo bu gai piping ziji",
+  "tree": "[IP [DP:i Lisi] [VP [V renwei] [CP [IP [DP:j wo] [VP bu gai [V piping] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {
+   "preceding": "Lisi zenme xiang? 'What does Lisi think?'",
+   "topic": "i"
+  },
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_68",
+  "source": "Chou & Phan 2026",
+  "example": "(68)",
+  "page": 26,
+  "language": "zh",
+  "sentence": "Lisi bu kaixin yinwei ta renwei wo bu gai piping ziji",
+  "tree": "[IP [DP:m Lisi] [VP bu [V kaixin] [CP [C yinwei] [IP [DP:i ta] [VP [V renwei] [CP [IP [DP:j wo] [VP bu gai [V piping] [DP:r ziji]]]]]]]]]",
+  "nominals": {
+   "m": {
+    "form": "Lisi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "coref": "i"
+   },
+   "i": {
+    "form": "ta (= Lisi)",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "wo",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_69a",
+  "source": "Chou & Phan 2026",
+  "example": "(69a)",
+  "page": 27,
+  "language": "zh",
+  "sentence": "Akiu renwei ☞ta bu xihuan ziji",
+  "tree": "[IP [DP:i Akiu] [VP [V renwei] [CP [IP [DP:j ta] [VP bu [V xihuan] [DP:r ziji]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Akiu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "ta",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": true
+   },
+   "r": {
+    "form": "ziji",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_69b",
+  "source": "Chou & Phan 2026",
+  "example": "(69b)",
+  "page": 27,
+  "language": "vi",
+  "sentence": "Tân nghĩ ☞anh ấy đã trách mình",
+  "tree": "[IP [DP:i Tân] [VP [V nghĩ] [CP [IP [DP:j anh_ấy] [VP đã [V trách] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "anh ấy",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": true
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_76",
+  "source": "Chou & Phan 2026",
+  "example": "(76)",
+  "page": 31,
+  "language": "vi",
+  "sentence": "Tân tưởng Nguyên biết Nam bầu cho mình",
+  "tree": "[IP [DP:i Tân] [VP [V tưởng] [CP [IP [DP:j Nguyên] [VP [V biết] [CP [IP [DP:k Nam] [VP [V bầu] [PP [P cho] [DP:r mình]]]]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_78b",
+  "source": "Chou & Phan 2026",
+  "example": "(78b)",
+  "page": 32,
+  "language": "vi",
+  "sentence": "Mai thấy Nam đặt một bông hồng bên cạnh mình",
+  "tree": "[IP [DP:i Mai] [VP [V thấy] [IP [DP:j Nam] [VP [V đặt] một bông hồng [PP [P bên_cạnh] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Mai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_78c",
+  "source": "Chou & Phan 2026",
+  "example": "(78c)",
+  "page": 32,
+  "language": "vi",
+  "sentence": "Mai bảo Nam rằng Hằng yêu mình",
+  "tree": "[IP [DP:i Mai] [VP [V bảo] [DP:j Nam] [CP rằng [IP [DP:k Hằng] [VP [V yêu] [DP:r mình]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Mai",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Nam",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Hằng",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_81",
+  "source": "Chou & Phan 2026",
+  "example": "(81)",
+  "page": 34,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ Tân không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP [IP [DP:j Tân] [VP không nên [V bầu] [PP [P cho] [DP:r mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Tân",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_86",
+  "source": "Chou & Phan 2026",
+  "example": "(86)",
+  "page": 37,
+  "language": "vi",
+  "sentence": "Nguyên nghĩ là mình không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V nghĩ] [CP là [IP [DP:r mình] [VP không nên [V bầu] [PP [P cho] [DP:r2 mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   },
+   "r2": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_88",
+  "source": "Chou & Phan 2026",
+  "example": "(88)",
+  "page": 38,
+  "language": "vi",
+  "sentence": "Nguyên thuyết phục mình là Bình không nên bầu cho mình",
+  "tree": "[IP [DP:i Nguyên] [VP [V thuyết_phục] [DP:r mình] [CP là [IP [DP:k Bình] [VP không nên [V bầu] [PP [P cho] [DP:r2 mình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   },
+   "r2": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "CP2026_89",
+  "source": "Chou & Phan 2026",
+  "example": "(89)",
+  "page": 38,
+  "language": "vi",
+  "sentence": "Nguyên thuyết phục mình là mình không nên bầu cho Bình",
+  "tree": "[IP [DP:i Nguyên] [VP [V thuyết_phục] [DP:r mình] [CP là [IP [DP:r2 mình] [VP không nên [V bầu] [PP [P cho] [DP:k Bình]]]]]]]",
+  "nominals": {
+   "i": {
+    "form": "Nguyên",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "Bình",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "mình",
+    "reflexive": true
+   },
+   "r2": {
+    "form": "mình",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": ""
+ },
+ {
+  "id": "N2014_3",
+  "source": "Nishigauchi 2014",
+  "example": "(3)",
+  "page": 159,
+  "language": "ja",
+  "sentence": "Taro-ga zibun-o home-ta",
+  "tree": "[IP [DP:i Taro] [VP [DP:r zibun] [V home] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Taro",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_12a",
+  "source": "Nishigauchi 2014",
+  "example": "(12a)",
+  "page": 162,
+  "language": "ja",
+  "sentence": "Mari-ga zibun-ni mizu-o kake-ta toki, Takasi-wa zubu-nure-ni nat-ta",
+  "tree": "[IP [CP [IP [DP:j Mari] [VP [DP:r zibun] mizu [V kake] -ta]] [C toki]] [DP:i Takasi] [VP [V zubu-nure-ni_nat] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_12b",
+  "source": "Nishigauchi 2014",
+  "example": "(12b)",
+  "page": 162,
+  "language": "ja",
+  "sentence": "Mari-ga zibun-ni mizu-o kake-ta node, Takasi-wa zubu-nure-ni nat-ta",
+  "tree": "[IP [CP [IP [DP:j Mari] [VP [DP:r zibun] mizu [V kake] -ta]] [C node]] [DP:i Takasi] [VP [V zubu-nure-ni_nat] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_24",
+  "source": "Nishigauchi 2014",
+  "example": "(24)",
+  "page": 166,
+  "language": "ja",
+  "sentence": "Iinkai-ga zibun-o erab-i_soo-ni_nat-ta toki, Takasi-wa huan-ni_nat",
+  "tree": "[IP [CP [IP [DP:c Iinkai] [VP [DP:r zibun] [V erab-i_soo-ni_nat] -ta]] [C toki]] [DP:i Takasi] [VP [V huan-ni_nat] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "iinkai",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": true
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware: from the matrix predicate (worried = aware; fast asleep = unaware), N (24)-(26)",
+  "pov": {
+   "head": "Evid"
+  }
+ },
+ {
+  "id": "N2014_25",
+  "source": "Nishigauchi 2014",
+  "example": "(25)",
+  "page": 166,
+  "language": "ja",
+  "sentence": "Iinkai-ga zibun-o erab-i_soo-ni_nat-ta toki, Takasi-wa gussuri_nemut",
+  "tree": "[IP [CP [IP [DP:c Iinkai] [VP [DP:r zibun] [V erab-i_soo-ni_nat] -ta]] [C toki]] [DP:i Takasi] [VP [V gussuri_nemut] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "iinkai",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware: from the matrix predicate (worried = aware; fast asleep = unaware), N (24)-(26)",
+  "pov": {
+   "head": "Evid"
+  }
+ },
+ {
+  "id": "N2014_26",
+  "source": "Nishigauchi 2014",
+  "example": "(26)",
+  "page": 166,
+  "language": "ja",
+  "sentence": "Iinkai-ga zibun-o eran-de_kure-ta toki, Takasi-wa gussuri_nemut",
+  "tree": "[IP [CP [IP [DP:c Iinkai] [VP [DP:r zibun] [V eran-de_kure] -ta]] [C toki]] [DP:i Takasi] [VP [V gussuri_nemut] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "iinkai",
+    "person": 3,
+    "number": "sg",
+    "animate": false,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware: from the matrix predicate (worried = aware; fast asleep = unaware), N (24)-(26)",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "N2014_71a",
+  "source": "Nishigauchi 2014",
+  "example": "(71a)",
+  "page": 188,
+  "language": "ja",
+  "sentence": "Minna-ga zibun-o home-te simaw-ta toki, Takasi-wa gussuri_nemut",
+  "tree": "[IP [CP [IP [DP:c Minna] [VP [DP:r zibun] [V home-te_simaw] -ta]] [C toki]] [DP:i Takasi] [VP [V gussuri_nemut] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "minna",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": false
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware: from the matrix predicate (surprised = aware; asleep = unaware)",
+  "pov": {
+   "head": "Eval"
+  }
+ },
+ {
+  "id": "N2014_71b",
+  "source": "Nishigauchi 2014",
+  "example": "(71b)",
+  "page": 188,
+  "language": "ja",
+  "sentence": "Minna-ga zibun-o home-te simaw-ta toki, Takasi-wa hidoku_odoroi",
+  "tree": "[IP [CP [IP [DP:c Minna] [VP [DP:r zibun] [V home-te_simaw] -ta]] [C toki]] [DP:i Takasi] [VP [V hidoku_odoroi] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "minna",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {
+    "i": true
+   }
+  },
+  "context": {},
+  "tests": {},
+  "note": "aware: from the matrix predicate (surprised = aware; asleep = unaware)",
+  "pov": {
+   "head": "Eval"
+  }
+ },
+ {
+  "id": "N2014_79",
+  "source": "Nishigauchi 2014",
+  "example": "(79)",
+  "page": 190,
+  "language": "ja",
+  "sentence": "C Kyoozyu-ga zibun-o in'yoo-sita koto-ga Takasi-o utyooten-ni_si-ta",
+  "tree": "[IP [CP [IP [DP:c C_Kyoozyu] [VP [DP:r zibun] [V in'yoo-sita]]] koto] [VP [DP:i Takasi] [V utyooten-ni_si-ta]]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "C Kyoozyu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_80",
+  "source": "Nishigauchi 2014",
+  "example": "(80)",
+  "page": 190,
+  "language": "ja",
+  "sentence": "C Kyoozyu-ga zibun-o in'yoo-sita koto-ga Takasi-o yuumei-ni_si-ta",
+  "tree": "[IP [CP [IP [DP:c C_Kyoozyu] [VP [DP:r zibun] [V in'yoo-sita]]] koto] [VP [DP:i Takasi] [V yuumei-ni_si-ta]]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "C Kyoozyu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_81",
+  "source": "Nishigauchi 2014",
+  "example": "(81)",
+  "page": 190,
+  "language": "ja",
+  "sentence": "C Kyoozyu-ga zibun-o in'yoo-site_kure-ta koto-ga Takasi-o yuumei-ni_si-ta",
+  "tree": "[IP [CP [IP [DP:c C_Kyoozyu] [VP [DP:r zibun] [V in'yoo-site_kure-ta]]] koto] [VP [DP:i Takasi] [V yuumei-ni_si-ta]]]",
+  "nominals": {
+   "i": {
+    "form": "Takasi",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "c": {
+    "form": "C Kyoozyu",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "N2014_87a",
+  "source": "Nishigauchi 2014",
+  "example": "(87a)",
+  "page": 193,
+  "language": "ja",
+  "sentence": "Sensei-ga Mari-ni kootyoo-ga zibun-o mukae-ni_ki-te_kure-ru koto-o tutae-ta",
+  "tree": "[IP [DP:i Sensei] [VP [DP:j Mari] [DP [CP [IP [DP:k kootyoo] [VP [DP:r zibun] [V mukae-ni_ki-te_kure-ru]]] koto]] [V tutae] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Sensei",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "kootyoo",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "N2014_87b",
+  "source": "Nishigauchi 2014",
+  "example": "(87b)",
+  "page": 193,
+  "language": "ja",
+  "sentence": "Sensei-ga Mari-ni kootyoo-ga zibun-o suisen-si_soo-na koto-o tutae-ta",
+  "tree": "[IP [DP:i Sensei] [VP [DP:j Mari] [DP [CP [IP [DP:k kootyoo] [VP [DP:r zibun] [V suisen-si_soo-na]]] koto]] [V tutae] -ta]]",
+  "nominals": {
+   "i": {
+    "form": "Sensei",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "k": {
+    "form": "kootyoo",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Evid"
+  }
+ },
+ {
+  "id": "N2014_99",
+  "source": "Nishigauchi 2014",
+  "example": "(99)",
+  "page": 198,
+  "language": "ja",
+  "sentence": "Taroo-wa Mari-ga zibun-ni kasi-ta o-kane-o nakusi-ta rasii",
+  "tree": "[IP [DP:i Taroo] [VP [DP [CP [IP [DP:j Mari] [VP [DP:r zibun] [V kasi-ta]]]] o-kane] [V nakusi] -ta] rasii]",
+  "nominals": {
+   "i": {
+    "form": "Taroo",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": null
+  }
+ },
+ {
+  "id": "N2014_100",
+  "source": "Nishigauchi 2014",
+  "example": "(100)",
+  "page": 198,
+  "language": "ja",
+  "sentence": "Taroo-wa Mari-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii",
+  "tree": "[IP [DP:i Taroo] [VP [DP [CP [IP [DP:j Mari] [VP [DP:r zibun] [V kasi-te_kure-ta]]]] o-kane] [V nakusi] -ta] rasii]",
+  "nominals": {
+   "i": {
+    "form": "Taroo",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Mari",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "N2014_101",
+  "source": "Nishigauchi 2014",
+  "example": "(101)",
+  "page": 198,
+  "language": "ja",
+  "sentence": "Taroo-wa boku-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii",
+  "tree": "[IP [DP:i Taroo] [VP [DP [CP [IP [DP:j boku] [VP [DP:r zibun] [V kasi-te_kure-ta]]]] o-kane] [V nakusi] -ta] rasii]",
+  "nominals": {
+   "i": {
+    "form": "Taroo",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "boku",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "N2014_101p",
+  "source": "Nishigauchi 2014",
+  "example": "(101')",
+  "page": 198,
+  "language": "ja",
+  "sentence": "Boku-wa Taro-ga zibun-ni kasi-te_kure-ta o-kane-o nakusi-ta rasii",
+  "tree": "[IP [DP:i Boku] [VP [DP [CP [IP [DP:j Taro] [VP [DP:r zibun] [V kasi-te_kure-ta]]]] o-kane] [V nakusi] -ta] rasii]",
+  "nominals": {
+   "i": {
+    "form": "Boku",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "j": {
+    "form": "Taro",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "zibun",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {},
+   "aware": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "pov": {
+   "head": "Benef"
+  }
+ },
+ {
+  "id": "S2018_34",
+  "source": "Sundaresan 2018",
+  "example": "(34)",
+  "page": 11,
+  "language": "ta",
+  "sentence": "Raman tann-æ paar-tt-aan",
+  "tree": "[IP [DP:i Raman] [VP [DP:r tann-æ] [V paar] -tt-aan]]",
+  "nominals": {
+   "i": {
+    "form": "Raman",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "persp": {}
+ },
+ {
+  "id": "S2018_14a",
+  "source": "Sundaresan 2018",
+  "example": "(14a)",
+  "page": 7,
+  "language": "ta",
+  "sentence": "Naan Seetha tann-æ paar-tt-aaɭ-ŭnnŭ so-nn-een",
+  "tree": "[IP [DP:a Naan] [VP [CP [IP [DP:i Seetha] [VP [DP:r tann-æ] [V paar] -tt-aaɭ]] ŭnnŭ] [V so-nn] -een]]",
+  "nominals": {
+   "a": {
+    "form": "naan",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "i": {
+    "form": "Seetha",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "f"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "persp": {}
+ },
+ {
+  "id": "S2018_54",
+  "source": "Sundaresan 2018",
+  "example": "(54)",
+  "page": 20,
+  "language": "ta",
+  "sentence": "Naan taan school-ŭkkŭ poo-r-een-nnŭ so-nn-een",
+  "tree": "[IP [DP:i Naan] [VP [CP [IP [DP:r taan] [VP school-ŭkkŭ [V poo] -r-een]] nnŭ] [V so-nn] -een]]",
+  "nominals": {
+   "i": {
+    "form": "naan",
+    "person": 1,
+    "number": "sg",
+    "animate": true,
+    "deictic": false
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "persp": {
+   "agr": "1sg"
+  }
+ },
+ {
+  "id": "S2018_28",
+  "source": "Sundaresan 2018",
+  "example": "(28)",
+  "page": 10,
+  "language": "ta",
+  "sentence": "Raman-ŭkkŭ taan ʤejčč-æ višijam-ee teri-jaadŭ",
+  "tree": "[IP [DP:i Raman-ŭkkŭ] [VP [DP [GerP [DP:r taan] [VP [V ʤej] -čč-æ]] višijam-ee] [V teri] -jaadŭ]]",
+  "nominals": {
+   "i": {
+    "form": "Raman",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "persp": {}
+ },
+ {
+  "id": "S2018_38",
+  "source": "Sundaresan 2018",
+  "example": "(38)",
+  "page": 12,
+  "language": "ta",
+  "sentence": "Avaɭ avan taan paris-æ tookkapoo-gir-aaɭ-nnŭ namb-in-aan-ŭnnŭ pasaŋ-gaɭ-kiʈʈæ kaaʈʈ-in-aaɭ",
+  "tree": "[IP [DP:i Avaɭ] [VP [CP [IP [DP:j avan] [VP [CP [IP [DP:r taan] [VP paris-æ [V tookkapoo] -gir]] nnŭ] [V namb] -in-aan]] ŭnnŭ] [DP:k pasaŋ-gaɭ-kiʈʈæ] [V kaaʈʈ] -in-aaɭ]]",
+  "nominals": {
+   "i": {
+    "form": "avaɭ",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "f"
+   },
+   "j": {
+    "form": "avan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "k": {
+    "form": "pasaŋ-gaɭ",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "holders: scenario (37), Maya (= she) shows her sons; agr = verb agreement on lose.go",
+  "persp": {
+   "agr": "3fsg",
+   "holders": [
+    "i"
+   ]
+  }
+ },
+ {
+  "id": "S2018_39",
+  "source": "Sundaresan 2018",
+  "example": "(39)",
+  "page": 12,
+  "language": "ta",
+  "sentence": "Avaɭ avan taan paris-æ tookkapoo-gir-aan-nnŭ namb-in-aan-ŭnnŭ pasaŋ-gaɭ-kiʈʈæ kaaʈʈ-in-aaɭ",
+  "tree": "[IP [DP:i Avaɭ] [VP [CP [IP [DP:j avan] [VP [CP [IP [DP:r taan] [VP paris-æ [V tookkapoo] -gir]] nnŭ] [V namb] -in-aan]] ŭnnŭ] [DP:k pasaŋ-gaɭ-kiʈʈæ] [V kaaʈʈ] -in-aaɭ]]",
+  "nominals": {
+   "i": {
+    "form": "avaɭ",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "f"
+   },
+   "j": {
+    "form": "avan",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "k": {
+    "form": "pasaŋ-gaɭ",
+    "person": 3,
+    "number": "pl",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "holders: scenario (37), Maya (= she) shows her sons; agr = verb agreement on lose.go",
+  "persp": {
+   "agr": "3msg",
+   "holders": [
+    "i"
+   ]
+  }
+ },
+ {
+  "id": "S2018_42",
+  "source": "Sundaresan 2018",
+  "example": "(42)",
+  "page": 13,
+  "language": "ta",
+  "sentence": "Raman taan viiʈʈ-ŭkkŭ tanijaa poo-r-een-nnŭ so-nn-aan",
+  "tree": "[IP [DP:i Raman] [VP [CP [IP [DP:r taan] [VP viiʈʈ-ŭkkŭ tanijaa [V poo] -r-een]] nnŭ] [V so-nn] -aan]]",
+  "nominals": {
+   "i": {
+    "form": "Raman",
+    "person": 3,
+    "number": "sg",
+    "animate": true,
+    "deictic": false,
+    "gender": "m"
+   },
+   "r": {
+    "form": "taan",
+    "reflexive": true
+   }
+  },
+  "scenario": {
+   "de_se": {}
+  },
+  "context": {},
+  "tests": {},
+  "note": "",
+  "persp": {
+   "agr": "1sg"
+  }
+ }
+]

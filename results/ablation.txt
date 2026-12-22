@@ -1,0 +1,492 @@
+M4 single-rule ablations. Counts refer to readings, not sentences.
+lost = wrong + undecided + absent (previously matched only).
+wrong: covered non-match. undecided: UNDETERMINED. absent: candidate no longer generated.
+gained: new match. other: changed status with same match flag.
+unscored: changes to candidates without gold, including split and joint candidates.
+The last column lists losses as ID/candidate. See details below for other changes.
+
+M4-main
+rule           lost  wrong undecided absent gained other unscored    lost readings
+SYN-01a          34     11        23      0      0     0       18    HL2001_3a/j, HL2001_3b/i, HL2001_3d/j, HL2001_8a/k, HL2001_8b/k, HL2001_9/j, HL2001_10/i, HL2001_11a/j, HL2001_11b/j, HL2001_11c/j, HL2001_13/k,k, HL2001_13/k,j, HL2001_13/k,i, HL2001_13/j,k, HL2001_13/i,k, HL2001_27/j, HL2001_57/j, HL2001_58/j, HL2001_59/j, HL2001_60/j, HL2001_61/j, HL2001_66/i, HL2001_73a/i, HL2001_74a/i, HL2001_75a/i, CP2026_10a/j, CP2026_10b/j, CP2026_12a/k, CP2026_12b/k, CP2026_15a/j, CP2026_15b/j, CP2026_67/j, CP2026_68/j, CP2026_69a/j
+SYN-01b          25      1        24      0      0     0       10    CP2026_1/i, CP2026_2/j, CP2026_3/i, CP2026_4a/k, CP2026_4b/k, CP2026_5/i, CP2026_9a/j, CP2026_9b/j, CP2026_11a/k, CP2026_11b/k, CP2026_55a/k, CP2026_14/k, CP2026_16a/j, CP2026_16b/j, CP2026_fn8/i, CP2026_59/j, CP2026_64/j, CP2026_69b/j, CP2026_76/k, CP2026_78b/j, CP2026_81/j, CP2026_88/i,i, CP2026_88/i,sp, CP2026_89/i,i, CP2026_89/i,sp
+SYN-02b           3      3         0      0      0     0        0    HL2001_35b/i, HL2001_41a/i, CP2026_6a/i
+SYN-04            4      1         3      0      0     0        0    HL2001_3c/i, HL2001_77/i, HL2001_78/i, CP2026_7a/i
+LOG-01            1      0         1      0      0     0        6    CP2026_21b/i
+LOG-02           65      2        63      0      0     2        0    HL2001_3a/i, HL2001_3d/i, HL2001_8a/i, HL2001_8b/i, HL2001_9/i, HL2001_11a/i, HL2001_11b/i, HL2001_11c/i, HL2001_13/j,j, HL2001_13/i,i, HL2001_13/k,j, HL2001_13/k,i, HL2001_13/j,k, HL2001_13/i,k, HL2001_26/i, HL2001_35b/i, HL2001_40/i, HL2001_40_dese/i, HL2001_41a/i, HL2001_57/i, HL2001_60/i, HL2001_61/i, HL2001_73c/i, HL2001_74c/i, HL2001_fn18/i, CP2026_2/i, CP2026_4a/i, CP2026_4b/i, CP2026_7c/i, CP2026_9a/i, CP2026_9b/i, CP2026_10a/i, CP2026_10b/i, CP2026_11a/i, CP2026_11b/i, CP2026_55a/i, CP2026_12a/i, CP2026_12b/i, CP2026_14/i, CP2026_14/j, CP2026_15a/i, CP2026_15b/i, CP2026_16a/i, CP2026_16b/i, CP2026_19_dese/i, CP2026_19_nondese/i, CP2026_fn22/i, CP2026_59/i, CP2026_61/i, CP2026_64/i, CP2026_67/i, CP2026_68/i, CP2026_69a/i, CP2026_69b/i, CP2026_76/i, CP2026_76/j, CP2026_78c/i, CP2026_81/i, CP2026_86/i,i, CP2026_88/i,i, CP2026_88/sp,i, CP2026_89/i,i, CP2026_89/sp,i, N2014_79/i, N2014_87b/i
+LOG-03            1      1         0      0      0     0        1    CP2026_6b/i
+LOG-04            3      0         3      0      0     0        0    HL2001_29/i, HL2001_35c/i, HL2001_46/i
+LOG-05            4      0         4      0      0     1        0    HL2001_27/i, HL2001_43a/i, HL2001_43b/i, HL2001_75c/i
+LOG-06            1      0         1      0      0     0        0    CP2026_78b/i
+NUM-01            5      3         0      2      0     0      158    HL2001_10/j, HL2001_58/i, HL2001_59/i, CP2026_78b/i+j, CP2026_78c/i+j
+BLK-01           14     14         0      0      0     1        0    HL2001_3d/i, HL2001_11a/i, HL2001_73c/i, HL2001_74c/i, HL2001_75c/i, CP2026_9a/i, CP2026_9b/i, CP2026_10b/i, CP2026_14/i, CP2026_15b/i, CP2026_16b/i, CP2026_67/i, CP2026_68/i, CP2026_69a/i
+BLK-01w           3      3         0      0      0     2        0    HL2001_8a/i, HL2001_8b/i, CP2026_12b/i
+BLK-02            4      4         0      0      0     0        0    CP2026_9a/i, CP2026_9b/i, CP2026_14/i, CP2026_16b/i
+BLK-03            0      0         0      0      0     0        0
+CTX-01            2      2         0      0      0     0        0    CP2026_59/i, CP2026_64/i
+CTX-02            1      1         0      0      0     0        0    CP2026_61/i
+MULT-01           4      4         0      0      0     0        1    HL2001_13/i,j, HL2001_13/j,i, CP2026_86/sp,i, CP2026_86/i,sp
+PRON-01          10      0         0     10      0     0       39    CP2026_81/sp, CP2026_86/sp,sp, CP2026_86/sp,i, CP2026_86/i,sp, CP2026_88/sp,sp, CP2026_88/i,sp, CP2026_88/sp,i, CP2026_89/sp,sp, CP2026_89/i,sp, CP2026_89/sp,i
+PRON-02           0      0         0      0      0     0        8
+SRC-01            1      0         1      0      0     0        0    HL2001_79/i
+HL-ASYM           2      2         0      0      0     0        0    HL2001_11b/i, HL2001_11c/i
+ZIJI-ANIM         0      0         0      0      0     0        5
+N2014-BLK         1      1         0      0      0     0        0    N2014_101/i
+S2018-AUTH        2      2         0      0      0     0        0    S2018_14a/a, S2018_54/i
+S2018-ANTILOC     0      0         0      0      0     0        0
+S2018-AGR         2      2         0      0      0     0        0    S2018_38/j, S2018_39/i
+
+M4-alt
+rule           lost  wrong undecided absent gained other unscored    lost readings
+SYN-01a          34     11        23      0      0     0       18    HL2001_3a/j, HL2001_3b/i, HL2001_3d/j, HL2001_8a/k, HL2001_8b/k, HL2001_9/j, HL2001_10/i, HL2001_11a/j, HL2001_11b/j, HL2001_11c/j, HL2001_13/k,k, HL2001_13/k,j, HL2001_13/k,i, HL2001_13/j,k, HL2001_13/i,k, HL2001_27/j, HL2001_57/j, HL2001_58/j, HL2001_59/j, HL2001_60/j, HL2001_61/j, HL2001_66/i, HL2001_73a/i, HL2001_74a/i, HL2001_75a/i, CP2026_10a/j, CP2026_10b/j, CP2026_12a/k, CP2026_12b/k, CP2026_15a/j, CP2026_15b/j, CP2026_67/j, CP2026_68/j, CP2026_69a/j
+SYN-01b          25      1        24      0      0     0       10    CP2026_1/i, CP2026_2/j, CP2026_3/i, CP2026_4a/k, CP2026_4b/k, CP2026_5/i, CP2026_9a/j, CP2026_9b/j, CP2026_11a/k, CP2026_11b/k, CP2026_55a/k, CP2026_14/k, CP2026_16a/j, CP2026_16b/j, CP2026_fn8/i, CP2026_59/j, CP2026_64/j, CP2026_69b/j, CP2026_76/k, CP2026_78b/j, CP2026_81/j, CP2026_88/i,i, CP2026_88/i,sp, CP2026_89/i,i, CP2026_89/i,sp
+SYN-02b           3      3         0      0      0     0        0    HL2001_35b/i, HL2001_41a/i, CP2026_6a/i
+SYN-04            4      1         3      0      0     0        0    HL2001_3c/i, HL2001_77/i, HL2001_78/i, CP2026_7a/i
+LOG-01            1      0         1      0      0     0        6    CP2026_21b/i
+LOG-02           63      2        61      0      0     4        0    HL2001_3a/i, HL2001_3d/i, HL2001_8a/i, HL2001_8b/i, HL2001_9/i, HL2001_11a/i, HL2001_13/j,j, HL2001_13/i,i, HL2001_13/k,j, HL2001_13/k,i, HL2001_13/j,k, HL2001_13/i,k, HL2001_26/i, HL2001_35b/i, HL2001_40/i, HL2001_40_dese/i, HL2001_41a/i, HL2001_57/i, HL2001_60/i, HL2001_61/i, HL2001_73c/i, HL2001_74c/i, HL2001_fn18/i, CP2026_2/i, CP2026_4a/i, CP2026_4b/i, CP2026_7c/i, CP2026_9a/i, CP2026_9b/i, CP2026_10a/i, CP2026_10b/i, CP2026_11a/i, CP2026_11b/i, CP2026_55a/i, CP2026_12a/i, CP2026_12b/i, CP2026_14/i, CP2026_14/j, CP2026_15a/i, CP2026_15b/i, CP2026_16a/i, CP2026_16b/i, CP2026_19_dese/i, CP2026_19_nondese/i, CP2026_fn22/i, CP2026_59/i, CP2026_61/i, CP2026_64/i, CP2026_67/i, CP2026_68/i, CP2026_69a/i, CP2026_69b/i, CP2026_76/i, CP2026_76/j, CP2026_78c/i, CP2026_81/i, CP2026_86/i,i, CP2026_88/i,i, CP2026_88/sp,i, CP2026_89/i,i, CP2026_89/sp,i, N2014_79/i, N2014_87b/i
+LOG-03            1      1         0      0      0     0        1    CP2026_6b/i
+LOG-04            3      0         3      0      0     0        0    HL2001_29/i, HL2001_35c/i, HL2001_46/i
+LOG-05            4      0         4      0      0     1        0    HL2001_27/i, HL2001_43a/i, HL2001_43b/i, HL2001_75c/i
+LOG-06            1      0         1      0      0     0        0    CP2026_78b/i
+NUM-01            5      3         0      2      0     0      158    HL2001_10/j, HL2001_58/i, HL2001_59/i, CP2026_78b/i+j, CP2026_78c/i+j
+BLK-01            4      4         0      0      0     0        0    CP2026_9a/i, CP2026_9b/i, CP2026_14/i, CP2026_16b/i
+BLK-01w           0      0         0      0      0     0        0
+BLK-02            4      4         0      0      0     0        0    CP2026_9a/i, CP2026_9b/i, CP2026_14/i, CP2026_16b/i
+BLK-03           13     13         0      0      0     3        0    HL2001_3d/i, HL2001_8a/i, HL2001_8b/i, HL2001_11a/i, HL2001_73c/i, HL2001_74c/i, HL2001_75c/i, CP2026_10b/i, CP2026_12b/i, CP2026_15b/i, CP2026_67/i, CP2026_68/i, CP2026_69a/i
+CTX-01            2      2         0      0      0     0        0    CP2026_59/i, CP2026_64/i
+CTX-02            1      1         0      0      0     0        0    CP2026_61/i
+MULT-01           4      4         0      0      0     0        1    HL2001_13/i,j, HL2001_13/j,i, CP2026_86/sp,i, CP2026_86/i,sp
+PRON-01          10      0         0     10      0     0       39    CP2026_81/sp, CP2026_86/sp,sp, CP2026_86/sp,i, CP2026_86/i,sp, CP2026_88/sp,sp, CP2026_88/i,sp, CP2026_88/sp,i, CP2026_89/sp,sp, CP2026_89/i,sp, CP2026_89/sp,i
+PRON-02           0      0         0      0      0     0        8
+SRC-01            1      0         1      0      0     0        0    HL2001_79/i
+HL-ASYM           0      0         0      0      0     0        0
+ZIJI-ANIM         0      0         0      0      0     0        5
+N2014-BLK         1      1         0      0      0     0        0    N2014_101/i
+S2018-AUTH        2      2         0      0      0     0        0    S2018_14a/a, S2018_54/i
+S2018-ANTILOC     0      0         0      0      0     0        0
+S2018-AGR         2      2         0      0      0     0        0    S2018_38/j, S2018_39/i
+
+Changes to judged readings and unscored ZIJI-ANIM, PRON-02 and SRC-01 cases
+
+M4-main
+SYN-01a        undecided  HL2001_3a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_3b/i  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_3d/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_8a/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_8b/k  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_9/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_10/i  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11c/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_13/k,k  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_13/k,j  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/k,i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/j,k  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/i,k  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_27/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_57/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_58/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_59/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_60/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_61/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_66/i  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_73a/i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_74a/i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_75a/i  ACCEPTED -> REJECTED
+SYN-01a        undecided  CP2026_10a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_10b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_12a/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_12b/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_15a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_15b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_67/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_68/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_69a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_1/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_2/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_3/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_4a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_4b/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_5/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_9a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_9b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_11a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_11b/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_55a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_14/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_16a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_16b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        wrong      CP2026_fn8/i  ACCEPTED -> REJECTED
+SYN-01b        undecided  CP2026_59/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_64/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_69b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_76/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_78b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_81/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_88/i,i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_88/i,sp  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_89/i,i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_89/i,sp  ACCEPTED -> UNDETERMINED
+SYN-02b        wrong      HL2001_35b/i  ACCEPTED -> REJECTED
+SYN-02b        wrong      HL2001_41a/i  ACCEPTED -> REJECTED
+SYN-02b        wrong      CP2026_6a/i  ACCEPTED -> REJECTED
+SYN-04         undecided  HL2001_3c/i  ACCEPTED -> UNDETERMINED
+SYN-04         wrong      HL2001_77/i  ACCEPTED -> REJECTED
+SYN-04         undecided  HL2001_78/i  ACCEPTED -> UNDETERMINED
+SYN-04         undecided  CP2026_7a/i  ACCEPTED -> UNDETERMINED
+LOG-01         undecided  CP2026_21b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_3a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_3d/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_8a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_8b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_9/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_11a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_11b/i  MARGINAL -> UNDETERMINED
+LOG-02         undecided  HL2001_11c/i  MARGINAL -> UNDETERMINED
+LOG-02         undecided  HL2001_13/j,j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/k,j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/k,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/j,k  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/i,k  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_26/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_35b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_40/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_40_dese/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_41a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_57/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_60/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_61/i  ACCEPTED -> UNDETERMINED
+LOG-02         other      HL2001_73b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_73c/i  REJECTED -> UNDETERMINED
+LOG-02         other      HL2001_74b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_74c/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_fn18/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_2/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_4a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_4b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_7c/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_9a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_9b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_10a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_10b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_11a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_11b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_55a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_12a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_12b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_14/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_14/j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_15a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_15b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_16a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_16b/i  CONTEXT_DEPENDENT -> UNDETERMINED
+LOG-02         undecided  CP2026_19_dese/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_19_nondese/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_fn22/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_59/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_61/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_64/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_67/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_68/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_69a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_69b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_76/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_76/j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_78c/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_81/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_86/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_88/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_88/sp,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_89/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_89/sp,i  ACCEPTED -> UNDETERMINED
+LOG-02         wrong      N2014_79/i  ACCEPTED -> REJECTED
+LOG-02         wrong      N2014_87b/i  ACCEPTED -> REJECTED
+LOG-03         wrong      CP2026_6b/i  ACCEPTED -> MARGINAL
+LOG-04         undecided  HL2001_29/i  ACCEPTED -> UNDETERMINED
+LOG-04         undecided  HL2001_35c/i  MARGINAL -> UNDETERMINED
+LOG-04         undecided  HL2001_46/i  MARGINAL -> UNDETERMINED
+LOG-05         undecided  HL2001_27/i  ACCEPTED -> UNDETERMINED
+LOG-05         undecided  HL2001_43a/i  ACCEPTED -> UNDETERMINED
+LOG-05         undecided  HL2001_43b/i  MARGINAL -> UNDETERMINED
+LOG-05         other      HL2001_75b/i  REJECTED -> UNDETERMINED
+LOG-05         undecided  HL2001_75c/i  REJECTED -> UNDETERMINED
+LOG-06         undecided  CP2026_78b/i  ACCEPTED -> UNDETERMINED
+NUM-01         wrong      HL2001_10/j  REJECTED -> ACCEPTED
+NUM-01         wrong      HL2001_58/i  REJECTED -> ACCEPTED
+NUM-01         wrong      HL2001_59/i  REJECTED -> ACCEPTED
+NUM-01         absent     CP2026_78b/i+j  REJECTED -> MISSING
+NUM-01         absent     CP2026_78c/i+j  REJECTED -> MISSING
+BLK-01         wrong      HL2001_3d/i  REJECTED -> ACCEPTED
+BLK-01         wrong      HL2001_11a/i  REJECTED -> ACCEPTED
+BLK-01         wrong      HL2001_73c/i  REJECTED -> ACCEPTED
+BLK-01         wrong      HL2001_74c/i  REJECTED -> ACCEPTED
+BLK-01         other      HL2001_75b/i  REJECTED -> ACCEPTED
+BLK-01         wrong      HL2001_75c/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_9a/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_9b/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_10b/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_14/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_15b/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_16b/i  CONTEXT_DEPENDENT -> ACCEPTED
+BLK-01         wrong      CP2026_67/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_68/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_69a/i  REJECTED -> ACCEPTED
+BLK-01w        wrong      HL2001_8a/i  REJECTED -> ACCEPTED
+BLK-01w        wrong      HL2001_8b/i  REJECTED -> ACCEPTED
+BLK-01w        other      HL2001_73b/i  REJECTED -> ACCEPTED
+BLK-01w        other      HL2001_74b/i  REJECTED -> ACCEPTED
+BLK-01w        wrong      CP2026_12b/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_9a/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_9b/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_14/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_16b/i  CONTEXT_DEPENDENT -> ACCEPTED
+CTX-01         wrong      CP2026_59/i  ACCEPTED -> REJECTED
+CTX-01         wrong      CP2026_64/i  ACCEPTED -> CONTEXT_DEPENDENT
+CTX-02         wrong      CP2026_61/i  ACCEPTED -> REJECTED
+MULT-01        wrong      HL2001_13/i,j  REJECTED -> ACCEPTED
+MULT-01        wrong      HL2001_13/j,i  REJECTED -> ACCEPTED
+MULT-01        wrong      CP2026_86/sp,i  REJECTED -> ACCEPTED
+MULT-01        wrong      CP2026_86/i,sp  REJECTED -> ACCEPTED
+PRON-01        absent     CP2026_81/sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_86/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_86/sp,i  REJECTED -> MISSING
+PRON-01        absent     CP2026_86/i,sp  REJECTED -> MISSING
+PRON-01        absent     CP2026_88/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_88/i,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_88/sp,i  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/i,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/sp,i  ACCEPTED -> MISSING
+PRON-02        unscored   CP2026_11b/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_14/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_16b/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_55a/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_59/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_61/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_64/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_9a/sp  REJECTED -> ACCEPTED
+SRC-01         undecided  HL2001_79/i  REJECTED -> UNDETERMINED
+HL-ASYM        wrong      HL2001_11b/i  MARGINAL -> ACCEPTED
+HL-ASYM        wrong      HL2001_11c/i  MARGINAL -> ACCEPTED
+ZIJI-ANIM      unscored   CP2026_7a/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   CP2026_7b/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_3c/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_77/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_78/m  REJECTED -> ACCEPTED
+N2014-BLK      wrong      N2014_101/i  REJECTED -> ACCEPTED
+S2018-AUTH     wrong      S2018_14a/a  REJECTED -> ACCEPTED
+S2018-AUTH     wrong      S2018_54/i  REJECTED -> ACCEPTED
+S2018-AGR      wrong      S2018_38/j  REJECTED -> ACCEPTED
+S2018-AGR      wrong      S2018_39/i  REJECTED -> ACCEPTED
+
+M4-alt
+SYN-01a        undecided  HL2001_3a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_3b/i  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_3d/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_8a/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_8b/k  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_9/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_10/i  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_11c/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  HL2001_13/k,k  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_13/k,j  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/k,i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/j,k  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_13/i,k  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_27/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_57/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_58/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_59/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_60/j  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_61/j  ACCEPTED -> REJECTED
+SYN-01a        undecided  HL2001_66/i  ACCEPTED -> UNDETERMINED
+SYN-01a        wrong      HL2001_73a/i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_74a/i  ACCEPTED -> REJECTED
+SYN-01a        wrong      HL2001_75a/i  ACCEPTED -> REJECTED
+SYN-01a        undecided  CP2026_10a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_10b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_12a/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_12b/k  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_15a/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_15b/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_67/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_68/j  ACCEPTED -> UNDETERMINED
+SYN-01a        undecided  CP2026_69a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_1/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_2/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_3/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_4a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_4b/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_5/i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_9a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_9b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_11a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_11b/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_55a/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_14/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_16a/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_16b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        wrong      CP2026_fn8/i  ACCEPTED -> REJECTED
+SYN-01b        undecided  CP2026_59/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_64/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_69b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_76/k  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_78b/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_81/j  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_88/i,i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_88/i,sp  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_89/i,i  ACCEPTED -> UNDETERMINED
+SYN-01b        undecided  CP2026_89/i,sp  ACCEPTED -> UNDETERMINED
+SYN-02b        wrong      HL2001_35b/i  ACCEPTED -> REJECTED
+SYN-02b        wrong      HL2001_41a/i  ACCEPTED -> REJECTED
+SYN-02b        wrong      CP2026_6a/i  ACCEPTED -> REJECTED
+SYN-04         undecided  HL2001_3c/i  ACCEPTED -> UNDETERMINED
+SYN-04         wrong      HL2001_77/i  ACCEPTED -> REJECTED
+SYN-04         undecided  HL2001_78/i  ACCEPTED -> UNDETERMINED
+SYN-04         undecided  CP2026_7a/i  ACCEPTED -> UNDETERMINED
+LOG-01         undecided  CP2026_21b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_3a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_3d/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_8a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_8b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_9/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_11a/i  REJECTED -> UNDETERMINED
+LOG-02         other      HL2001_11b/i  ACCEPTED -> UNDETERMINED
+LOG-02         other      HL2001_11c/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/j,j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/k,j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/k,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/j,k  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_13/i,k  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_26/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_35b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_40/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_40_dese/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_41a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_57/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_60/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  HL2001_61/i  ACCEPTED -> UNDETERMINED
+LOG-02         other      HL2001_73b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_73c/i  REJECTED -> UNDETERMINED
+LOG-02         other      HL2001_74b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_74c/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  HL2001_fn18/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_2/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_4a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_4b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_7c/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_9a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_9b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_10a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_10b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_11a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_11b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_55a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_12a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_12b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_14/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_14/j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_15a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_15b/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_16a/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_16b/i  CONTEXT_DEPENDENT -> UNDETERMINED
+LOG-02         undecided  CP2026_19_dese/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_19_nondese/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_fn22/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_59/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_61/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_64/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_67/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_68/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_69a/i  REJECTED -> UNDETERMINED
+LOG-02         undecided  CP2026_69b/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_76/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_76/j  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_78c/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_81/i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_86/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_88/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_88/sp,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_89/i,i  ACCEPTED -> UNDETERMINED
+LOG-02         undecided  CP2026_89/sp,i  ACCEPTED -> UNDETERMINED
+LOG-02         wrong      N2014_79/i  ACCEPTED -> REJECTED
+LOG-02         wrong      N2014_87b/i  ACCEPTED -> REJECTED
+LOG-03         wrong      CP2026_6b/i  ACCEPTED -> MARGINAL
+LOG-04         undecided  HL2001_29/i  ACCEPTED -> UNDETERMINED
+LOG-04         undecided  HL2001_35c/i  MARGINAL -> UNDETERMINED
+LOG-04         undecided  HL2001_46/i  MARGINAL -> UNDETERMINED
+LOG-05         undecided  HL2001_27/i  ACCEPTED -> UNDETERMINED
+LOG-05         undecided  HL2001_43a/i  ACCEPTED -> UNDETERMINED
+LOG-05         undecided  HL2001_43b/i  MARGINAL -> UNDETERMINED
+LOG-05         other      HL2001_75b/i  REJECTED -> UNDETERMINED
+LOG-05         undecided  HL2001_75c/i  REJECTED -> UNDETERMINED
+LOG-06         undecided  CP2026_78b/i  ACCEPTED -> UNDETERMINED
+NUM-01         wrong      HL2001_10/j  REJECTED -> ACCEPTED
+NUM-01         wrong      HL2001_58/i  REJECTED -> ACCEPTED
+NUM-01         wrong      HL2001_59/i  REJECTED -> ACCEPTED
+NUM-01         absent     CP2026_78b/i+j  REJECTED -> MISSING
+NUM-01         absent     CP2026_78c/i+j  REJECTED -> MISSING
+BLK-01         wrong      CP2026_9a/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_9b/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_14/i  REJECTED -> ACCEPTED
+BLK-01         wrong      CP2026_16b/i  CONTEXT_DEPENDENT -> ACCEPTED
+BLK-02         wrong      CP2026_9a/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_9b/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_14/i  REJECTED -> ACCEPTED
+BLK-02         wrong      CP2026_16b/i  CONTEXT_DEPENDENT -> ACCEPTED
+BLK-03         wrong      HL2001_3d/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_8a/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_8b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_11a/i  REJECTED -> ACCEPTED
+BLK-03         other      HL2001_73b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_73c/i  REJECTED -> ACCEPTED
+BLK-03         other      HL2001_74b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_74c/i  REJECTED -> ACCEPTED
+BLK-03         other      HL2001_75b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      HL2001_75c/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_10b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_12b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_15b/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_67/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_68/i  REJECTED -> ACCEPTED
+BLK-03         wrong      CP2026_69a/i  REJECTED -> ACCEPTED
+CTX-01         wrong      CP2026_59/i  ACCEPTED -> REJECTED
+CTX-01         wrong      CP2026_64/i  ACCEPTED -> CONTEXT_DEPENDENT
+CTX-02         wrong      CP2026_61/i  ACCEPTED -> REJECTED
+MULT-01        wrong      HL2001_13/i,j  REJECTED -> ACCEPTED
+MULT-01        wrong      HL2001_13/j,i  REJECTED -> ACCEPTED
+MULT-01        wrong      CP2026_86/sp,i  REJECTED -> ACCEPTED
+MULT-01        wrong      CP2026_86/i,sp  REJECTED -> ACCEPTED
+PRON-01        absent     CP2026_81/sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_86/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_86/sp,i  REJECTED -> MISSING
+PRON-01        absent     CP2026_86/i,sp  REJECTED -> MISSING
+PRON-01        absent     CP2026_88/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_88/i,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_88/sp,i  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/sp,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/i,sp  ACCEPTED -> MISSING
+PRON-01        absent     CP2026_89/sp,i  ACCEPTED -> MISSING
+PRON-02        unscored   CP2026_11b/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_14/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_16b/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_55a/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_59/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_61/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_64/sp  REJECTED -> ACCEPTED
+PRON-02        unscored   CP2026_9a/sp  REJECTED -> ACCEPTED
+SRC-01         undecided  HL2001_79/i  REJECTED -> UNDETERMINED
+ZIJI-ANIM      unscored   CP2026_7a/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   CP2026_7b/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_3c/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_77/m  REJECTED -> ACCEPTED
+ZIJI-ANIM      unscored   HL2001_78/m  REJECTED -> ACCEPTED
+N2014-BLK      wrong      N2014_101/i  REJECTED -> ACCEPTED
+S2018-AUTH     wrong      S2018_14a/a  REJECTED -> ACCEPTED
+S2018-AUTH     wrong      S2018_54/i  REJECTED -> ACCEPTED
+S2018-AGR      wrong      S2018_38/j  REJECTED -> ACCEPTED
+S2018-AGR      wrong      S2018_39/i  REJECTED -> ACCEPTED

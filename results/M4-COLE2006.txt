@@ -1,0 +1,382 @@
+HL2001_3a  Huang & Liu 2001 (3a) ms. 2-3  [COLE2006]
+  Zhangsan renwei Lisi hen ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Zhangsan, λx[hate(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(Lisi, Lisi)
+
+HL2001_3b  Huang & Liu 2001 (3b) ms. 2-3  [COLE2006]
+  Zhangsan song (gei) Lisi yi-zhang ziji-de xiangpian
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): give(Zhangsan, Lisi, yi-zhang Zhangsan de xiangpian)
+  j  Lisi           reported *   predicted REJECTED           
+
+HL2001_3c  Huang & Liu 2001 (3c) ms. 2-3  [COLE2006]
+  Zhangsan-de jiaoao hai-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(jiaoao, Zhangsan)
+  m  jiaoao         (outside gold) predicted REJECTED
+
+HL2001_3d  Huang & Liu 2001 (3d) ms. 2-3  [COLE2006]
+  Zhangsan renwei ni hen ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  ni             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(ni, ni)
+
+HL2001_8a  Huang & Liu 2001 (8a) ms. 6  [COLE2006]
+  Zhangsan gaosu wo Lisi hen ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             reported *   predicted REJECTED           
+  k  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hate(Lisi, Lisi)
+
+HL2001_8b  Huang & Liu 2001 (8b) ms. 6  [COLE2006]
+  Zhangsan dui wo shuo Lisi chang piping ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             reported *   predicted REJECTED           
+  k  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_9  Huang & Liu 2001 (9) ms. 6  [COLE2006]
+  Lisi zhidao tamen chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): know(Lisi, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_10  Huang & Liu 2001 (10) ms. 6  [COLE2006]
+  tamen zhidao Lisi chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+  j  tamen          reported *   predicted REJECTED           
+
+HL2001_11a  Huang & Liu 2001 (11a) ms. 7  [COLE2006]
+  Zhangsan danxin wo hui piping ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+
+HL2001_11b  Huang & Liu 2001 (11b) ms. 7  [COLE2006]
+  wo danxin Zhangsan hui piping ziji
+  i  wo             reported ?   predicted ACCEPTED           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      - BLK-03       no other PIVOT
+      + RESULT       LD (attitude)
+      Predicate sketch (partial, omits negation/modality): worry(wo, λx[criticize(Zhangsan, x)])
+  j  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Zhangsan)
+
+HL2001_11c  Huang & Liu 2001 (11c) ms. 7  [COLE2006]
+  ni danxin Zhangsan hui piping ziji ma?
+  i  ni             reported ?   predicted ACCEPTED           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      - BLK-03       no other PIVOT
+      + RESULT       LD (attitude)
+      Predicate sketch (partial, omits negation/modality): worry(ni, λx[criticize(Zhangsan, x)])
+  j  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Zhangsan)
+
+HL2001_13  Huang & Liu 2001 (13), (55)-(56) ms. 8, 26  [COLE2006]
+  ZS renwei LS zhidao WW ba ziji-de shu song-gei-le ziji-de pengyou
+  k,k (WW, WW)       reported ok  predicted ACCEPTED           
+  j,j (LS, LS)       reported ok  predicted ACCEPTED           
+  i,i (ZS, ZS)       reported ok  predicted ACCEPTED           
+  k,j (WW, LS)       reported ok  predicted ACCEPTED           
+  k,i (WW, ZS)       reported ok  predicted ACCEPTED           
+  j,k (LS, WW)       reported ok  predicted ACCEPTED           
+  i,k (ZS, WW)       reported ok  predicted ACCEPTED           
+  i,j (ZS, LS)       reported *   predicted REJECTED           
+  j,i (LS, ZS)       reported *   predicted REJECTED           
+
+HL2001_26  Huang & Liu 2001 (26) ms. 12  [COLE2006]
+  Zhangsan shuo Lisi piping-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Zhangsan, λx[criticize(Lisi, x)])
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_27  Huang & Liu 2001 (27) ms. 12  [COLE2006]
+  Zhangsan bu xihuan nage piping ziji de ren
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= ren)      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(e (= ren), e (= ren))
+
+HL2001_29  Huang & Liu 2001 (29) ms. 12  [COLE2006]
+  yinwei Lisi piping-le ziji, Zhangsan gandao hen shangxin
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_35b  Huang & Liu 2001 (35b) ms. 16  [COLE2006]
+  ziji-de xiaohai mei de jiang de xiaoxi shi Lisi hen shangxin
+  i  Lisi           reported ok  predicted ACCEPTED           
+
+HL2001_35c  Huang & Liu 2001 (35c) ms. 16  [COLE2006]
+  Zhangsan lai kan ziji de shihou, Lisi zheng zai kan shu
+  i  Lisi           reported ?   predicted MARGINAL           
+  j  Zhangsan       (outside gold) predicted ACCEPTED
+
+HL2001_40  Huang & Liu 2001 (40) ms. 19-20  [COLE2006]
+  Zhangsan shuo pashou tou-le ziji-de pibao [non-de se scenario]
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  pashou         (outside gold) predicted ACCEPTED
+
+HL2001_40_dese  Huang & Liu 2001 (40) ms. 19-20  [COLE2006]
+  Zhangsan shuo pashou tou-le ziji-de pibao [de se]
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Zhangsan, λx[tou-le(pashou, x de pibao)])
+  j  pashou         (outside gold) predicted ACCEPTED
+
+HL2001_41a  Huang & Liu 2001 (41a) ms. 20  [COLE2006]
+  Zhangsan kuajiang ziji xia-le Lisi yi tiao
+  i  Lisi           reported ok  predicted ACCEPTED           
+  j  Zhangsan       (outside gold) predicted ACCEPTED
+
+HL2001_41b  Huang & Liu 2001 (41b) ms. 20  [COLE2006]
+  Zhangsan kuajiang Lisi xia-le ziji yi tiao
+  i  Lisi           reported *   predicted REJECTED           
+  j  Zhangsan       (outside gold) predicted UNDETERMINED
+
+HL2001_43a  Huang & Liu 2001 (43a) ms. 21  [COLE2006]
+  Zhangsan kuajiang-le changchang piping ziji de naxie ren
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  j  e (= ren)      (outside gold) predicted ACCEPTED
+
+HL2001_43b  Huang & Liu 2001 (43b) ms. 21  [COLE2006]
+  Zhangsan kuajiang-le houlai sha si ziji de naxie ren
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  e (= ren)      (outside gold) predicted ACCEPTED
+
+HL2001_46  Huang & Liu 2001 (46) ms. 22  [COLE2006]
+  (dang) Lisi piping ziji de shihou, Zhangsan zheng zai kan shu
+  i  Zhangsan       reported ??  predicted MARGINAL           
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_57  Huang & Liu 2001 (57) ms. 27  [COLE2006]
+  Lisi shuo tamen chang piping ziji
+  i  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(Lisi, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_58  Huang & Liu 2001 (58) ms. 27  [COLE2006]
+  tamen shuo Lisi chang piping ziji
+  i  tamen          reported *   predicted REJECTED           
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_59  Huang & Liu 2001 (59) ms. 27  [COLE2006]
+  tamen shuo tamen chang piping ziji
+  i  tamen          reported *   predicted REJECTED           
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_60  Huang & Liu 2001 (60) ms. 27  [COLE2006]
+  tamen dou shuo Lisi chang piping ziji
+  i  tamen dou      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(tamen dou, λx[criticize(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Lisi, Lisi)
+
+HL2001_61  Huang & Liu 2001 (61) ms. 27  [COLE2006]
+  tamen dou shuo tamen chang piping ziji
+  i  tamen dou      reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): say(tamen dou, λx[criticize(tamen, x)])
+  j  tamen          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(tamen, tamen)
+
+HL2001_66  Huang & Liu 2001 (66) ms. 30  [COLE2006]
+  Zhangsan gaosu wo ziji de fenshu
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Zhangsan, wo, Zhangsan de fenshu)
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_73a  Huang & Liu 2001 (73a) ms. 31  [COLE2006]
+  Zhangsan gaosu wo ziji de erzi zui congming
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): congming(Zhangsan de erzi)
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_73b  Huang & Liu 2001 (73b) ms. 31  [COLE2006]
+  Zhangsan gaosu wo Lisi zui xihuan ziji de erzi
+  i  Zhangsan       reported ??  predicted REJECTED           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      + BLK-03       PIVOT(s) in sentence: ['DP:j/object']
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_73c  Huang & Liu 2001 (73c) ms. 31  [COLE2006]
+  Zhangsan yiwei wo zui xihuan ziji de erzi
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_74a  Huang & Liu 2001 (74a) ms. 31  [COLE2006]
+  Zhangsan dui wo shuo ziji piping-le Lisi
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Lisi)
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted REJECTED
+
+HL2001_74b  Huang & Liu 2001 (74b) ms. 31  [COLE2006]
+  Zhangsan dui wo shuo Lisi piping-le ziji
+  i  Zhangsan       reported ??  predicted REJECTED           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      + LOG-02       attitude holder via attitude (de se: unknown)
+      + BLK-03       PIVOT(s) in sentence: ['DP:j/object']
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_74c  Huang & Liu 2001 (74c) ms. 31  [COLE2006]
+  Zhangsan shuo wo piping-le ziji
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_75a  Huang & Liu 2001 (75a) ms. 32  [COLE2006]
+  Zhangsan xiang wo tuijian ziji piping-le Lisi de nei-ben shu
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Zhangsan, Lisi)
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted REJECTED
+
+HL2001_75b  Huang & Liu 2001 (75b) ms. 32  [COLE2006]
+  Zhangsan xiang wo tuijian Lisi piping-le ziji de nei-ben shu
+  i  Zhangsan       reported ??  predicted REJECTED           << mismatch
+      - SYN-01a      InGC=False CCom=True
+      - SYN-04       SubCom=False inanimate container=False
+      + SYN-02       Subj=True SubCom(inanimate)=False
+      + LOG-01       animate=True
+      + NUM-01       semantically singular=True
+      ? LOG-02       not an attitude context of this candidate
+      ? LOG-03       empathy-locus test: unknown
+      + LOG-05       inside co-argument DP (aware: unknown)
+      + BLK-03       PIVOT(s) in sentence: ['DP:j/object']
+  j  wo             (outside gold) predicted REJECTED
+  k  Lisi           (outside gold) predicted ACCEPTED
+
+HL2001_75c  Huang & Liu 2001 (75c) ms. 32  [COLE2006]
+  Zhangsan zui xihuan wo piping-le ziji de nei-ben shu
+  i  Zhangsan       reported *   predicted REJECTED           
+  j  wo             (outside gold) predicted ACCEPTED
+
+HL2001_77  Huang & Liu 2001 (77) ms. 33  [COLE2006]
+  Zhangsan de biaoqing gaosu wo ziji shi wugude
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): be(Zhangsan)
+  j  wo             reported *   predicted REJECTED           
+  m  biaoqing       (outside gold) predicted REJECTED
+
+HL2001_78  Huang & Liu 2001 (78) ms. 33  [COLE2006]
+  Zhangsan de xin gen wo tandao-le ziji
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tandao-le(xin, wo, Zhangsan)
+  m  xin            (outside gold) predicted REJECTED
+  j  wo             (outside gold) predicted REJECTED
+
+HL2001_79  Huang & Liu 2001 (79) ms. 33  [COLE2006]
+  Zhangsan de shibai biaoshi tamen dui ziji mei xinxin
+  i  Zhangsan       reported *   predicted REJECTED           
+  m  shibai         (outside gold) predicted REJECTED
+  j  tamen          (outside gold) predicted ACCEPTED
+
+HL2001_fn18  Huang & Liu 2001 fn. 18 (i) ms. 51 and 52  [COLE2006]
+  Zhangsan de baogao biaoshi tamen dui ziji mei xinxin
+  i  Zhangsan       reported ok  predicted ACCEPTED           
+  m  baogao         (outside gold) predicted REJECTED
+  j  tamen          (outside gold) predicted ACCEPTED
+
+CP2026_7a  Chou & Phan 2026 (7a) p. 4  [COLE2006]
+  Ginny de baogao hai-le ziji
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(baogao, Ginny)
+  m  baogao         (outside gold) predicted REJECTED
+
+CP2026_7b  Chou & Phan 2026 (7b) p. 4  [COLE2006]
+  Ginny de baogao biaoshi ziji shi wugude
+  i  Ginny          reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): be(Ginny)
+  m  baogao         (outside gold) predicted REJECTED
+
+CP2026_7c  Chou & Phan 2026 (7c) p. 4  [COLE2006]
+  Ginny de baogao biaoshi Lisi hai-le ziji
+  i  Ginny          reported ok  predicted ACCEPTED           
+  m  baogao         (outside gold) predicted REJECTED
+  j  Lisi           (outside gold) predicted ACCEPTED
+
+CP2026_10a  Chou & Phan 2026 (10a) p. 7  [COLE2006]
+  Akiu zhidao Lisi bu xihuan ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): know(Akiu, λx[like(Lisi, x)])
+  j  Lisi           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(Lisi, Lisi)
+
+CP2026_10b  Chou & Phan 2026 (10b) p. 7  [COLE2006]
+  Akiu zhidao wo bu xihuan ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(wo, wo)
+
+CP2026_12a  Chou & Phan 2026 (12a) p. 7  [COLE2006]
+  Akiu gaosu Lisi Bier chang piping ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): tell(Akiu, λx[criticize(Bier, x)])
+  j  Lisi           reported *   predicted REJECTED           
+  k  Bier           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Bier, Bier)
+
+CP2026_12b  Chou & Phan 2026 (12b) p. 7  [COLE2006]
+  Akiu gaosu wo Bier chang piping ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  wo             reported *   predicted REJECTED           
+  k  Bier           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(Bier, Bier)
+
+CP2026_15a  Chou & Phan 2026 (15a) p. 9  [COLE2006]
+  Akiu renwei Lisi de mama hai-le ziji
+  i  Akiu           reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): think(Akiu, λx[hurt(Lisi de mama, x)])
+  j  Lisi de mama   reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(Lisi de mama, Lisi de mama)
+  k  Lisi           reported *   predicted REJECTED           
+
+CP2026_15b  Chou & Phan 2026 (15b) p. 9  [COLE2006]
+  Akiu renwei wo de mama hai-le ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  wo de mama     reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): hurt(wo de mama, wo de mama)
+  k  wo             reported *   predicted REJECTED           
+
+CP2026_67  Chou & Phan 2026 (66)-(67) p. 26  [COLE2006]
+  [Lisi zenme xiang?] Lisi renwei wo bu gai piping ziji
+  i  Lisi           reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+
+CP2026_68  Chou & Phan 2026 (68) p. 26  [COLE2006]
+  Lisi bu kaixin yinwei ta renwei wo bu gai piping ziji
+  i  ta (= Lisi)    reported *   predicted REJECTED           
+  j  wo             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): criticize(wo, wo)
+  m  Lisi           (outside gold) predicted UNDETERMINED
+
+CP2026_69a  Chou & Phan 2026 (69a) p. 27  [COLE2006]
+  Akiu renwei ☞ta bu xihuan ziji
+  i  Akiu           reported *   predicted REJECTED           
+  j  ta             reported ok  predicted ACCEPTED           
+      Predicate sketch (partial, omits negation/modality): like(ta, ta)

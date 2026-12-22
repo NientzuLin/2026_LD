@@ -1,0 +1,54 @@
+test_annotation_contrast (test_review.Review.test_annotation_contrast) ... ok
+test_competitor_set (test_review.Review.test_competitor_set) ... ok
+test_invalid_arguments (test_review.Review.test_invalid_arguments) ... ok
+test_profile_really_switches (test_review.Review.test_profile_really_switches) ... ok
+test_profile_subset (test_review.Review.test_profile_subset) ... ok
+test_scores (test_review.Review.test_scores) ... ok
+test_utf8 (test_review.Review.test_utf8) ... ok
+test_v10 (test_review.Review.test_v10) ... ok
+test_audit (test_revision.RegisterAndSource.test_audit) ... ok
+test_context_and_unused_nominal_ignored (test_revision.RegisterAndSource.test_context_and_unused_nominal_ignored) ... ok
+test_de_se_controls (test_revision.RegisterAndSource.test_de_se_controls) ... ok
+test_handout (test_revision.RegisterAndSource.test_handout) ... ok
+test_licensed_readings (test_revision.RegisterAndSource.test_licensed_readings) ... ok
+test_mandarin_limits_remain_visible (test_revision.RegisterAndSource.test_mandarin_limits_remain_visible) ... ok
+test_no_substring (test_revision.RegisterAndSource.test_no_substring) ... ok
+test_one_rule_off (test_revision.RegisterAndSource.test_one_rule_off) ... ok
+test_opposite_dependencies (test_revision.RegisterAndSource.test_opposite_dependencies) ... ok
+test_scope_of_changes (test_revision.RegisterAndSource.test_scope_of_changes) ... ok
+test_second_person_and_name (test_revision.RegisterAndSource.test_second_person_and_name) ... ok
+test_source (test_revision.RegisterAndSource.test_source) ... ok
+test_source_lexicon_not_id (test_revision.RegisterAndSource.test_source_lexicon_not_id) ... ok
+test_toi_and_casefold (test_revision.RegisterAndSource.test_toi_and_casefold) ... ok
+test_v4_counterexample (test_revision.RegisterAndSource.test_v4_counterexample) ... ok
+test_animacy (test_v3.V3.test_animacy) ... ok
+test_coverage (test_v3.V3.test_coverage) ... ok
+test_outer_subject (test_v3.V3.test_outer_subject) ... ok
+test_restoration (test_v3.V3.test_restoration) ... ok
+test_undecided (test_v3.V3.test_undecided) ... ok
+test_unscored (test_v3.V3.test_unscored) ... ok
+unittest.case.FunctionTestCase (test_adjunct_types) ... ok
+unittest.case.FunctionTestCase (test_animate_container_blocks_subcommand) ... ok
+unittest.case.FunctionTestCase (test_ccommand_and_subject) ... ok
+unittest.case.FunctionTestCase (test_competitor_positions) ... ok
+unittest.case.FunctionTestCase (test_ddr_and_attitude) ... ok
+unittest.case.FunctionTestCase (test_empathy_unknown_is_undetermined) ... ok
+unittest.case.FunctionTestCase (test_experiencer_counts_as_subject) ... ok
+unittest.case.FunctionTestCase (test_interfaces_need_annotation) ... ok
+unittest.case.FunctionTestCase (test_mult01) ... ok
+unittest.case.FunctionTestCase (test_nishigauchi_axis_vs_sentient) ... ok
+unittest.case.FunctionTestCase (test_no_gold_in_inputs) ... ok
+unittest.case.FunctionTestCase (test_non_de_se_blocks_attitude) ... ok
+unittest.case.FunctionTestCase (test_non_de_se_rejects_in_attitude_context) ... ok
+unittest.case.FunctionTestCase (test_possessor_does_not_ccommand_but_subcommands) ... ok
+unittest.case.FunctionTestCase (test_profiles_differ_on_object_blocker)
+The same input gets different verdicts from H&L vs C&P: the parameter is in the profile, not the data. ... ok
+unittest.case.FunctionTestCase (test_rule_switch_restores) ... ok
+unittest.case.FunctionTestCase (test_split_antecedent_rejected) ... ok
+unittest.case.FunctionTestCase (test_sundaresan_agreement) ... ok
+unittest.case.FunctionTestCase (test_topic_overrides_only_for_minh) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 1.228s
+
+OK
